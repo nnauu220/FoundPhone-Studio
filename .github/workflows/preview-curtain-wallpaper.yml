@@ -20,7 +20,7 @@ jobs:
       - name: Checkout preview branch
         uses: actions/checkout@v4
         with:
-          ref: feature/passcode-1122-curtain-wallpaper
+          ref: curtain-wallpaper-update
           path: preview-src
       - name: Setup Node
         uses: actions/setup-node@v4
