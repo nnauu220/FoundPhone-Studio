@@ -4918,3 +4918,12 @@ label {
   background: #e34f58;
   transform: rotate(135deg);
 }
+
+/* Custom lock-screen and home-screen wallpaper */
+.wallpaper-curtain {
+  background-color: #d8d9d2;
+  background-image: url("/wallpapers/curtain-wallpaper.webp");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
