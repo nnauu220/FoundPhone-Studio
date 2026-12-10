@@ -1,700 +1,4969 @@
 {
   "scriptVersion": 1,
-  "id": "ui-test-phone-v2",
-  "title": "捡手机",
-  "description": "仅用于界面测试，不含剧情",
-  "revision": 3,
+  "id": "wego6-found-phone",
+  "title": "WEGO-6｜捡到空汰的手机",
+  "description": "一部属于WEGO-6成员Kuta（空汰）的手机。所有故事均为虚构平行世界设定。",
+  "revision": 4,
   "phone": {
-    "owner": "机主",
-    "date": "2026-10-25",
-    "time": "09:41",
-    "battery": 94,
+    "owner": "空汰",
+    "date": "2026-12-10",
+    "time": "21:18",
+    "battery": 100,
     "network": "5G",
     "wallpaper": "apple-wwdc26",
-    "passcode": "1122"
+    "passcode": "1122",
+    "theme": "light",
+    "notifications": true
   },
   "installedApps": [
-    "appstore",
     {
-      "id": "wechat",
-      "name": "微信",
-      "installed": true,
-      "visible": true,
-      "dock": false,
-      "folder": "",
-      "icon": ""
-    },
-    {
-      "id": "douyin",
-      "name": "抖音",
-      "installed": true,
-      "visible": true,
-      "dock": false,
-      "folder": "",
-      "icon": ""
-    },
-    "phone",
-    "messages",
-    "contacts",
-    "photos",
-    {
-      "id": "camera",
-      "name": "相机",
+      "id": "phone",
       "installed": true,
       "visible": true,
       "dock": true,
       "folder": "",
       "icon": ""
     },
-    "safari",
-    "notes",
-    "calendar",
-    "mail",
-    "clock",
-    "reminders",
-    "files",
-    "music",
-    "maps",
-    "weather",
-    "wallet",
-    "health",
-    "find",
-    "calculator",
-    "settings",
-    "qq",
-    "weibo",
-    "redbook",
-    "bilibili",
-    "alipay",
-    "taobao",
-    "netease",
-    "delivery",
-    "forum",
-    "whatsapp",
-    "instagram",
-    "tiktok",
-    "twitter",
-    "telegram",
-    "discord",
-    "youtube",
-    "line",
-    "snapchat",
-    "facebook",
-    "messenger",
-    "reddit",
-    "spotify",
-    "netflix",
-    "pinterest",
-    "threads",
-    "kakao"
+    {
+      "id": "messages",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "contacts",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "photos",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "camera",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "safari",
+      "installed": true,
+      "visible": true,
+      "dock": true,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "notes",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "calendar",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "clock",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "reminders",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "files",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "music",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "maps",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "weather",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "settings",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "appstore",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "kakao",
+      "installed": true,
+      "visible": true,
+      "dock": true,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "instagram",
+      "installed": true,
+      "visible": true,
+      "dock": true,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "twitter",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "threads",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "forum",
+      "name": "Weverse",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "line",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "whatsapp",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "delivery",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "taobao",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "netease",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "spotify",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "youtube",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    }
   ],
   "contacts": [
     {
-      "id": "test-contact",
-      "name": "测试联系人",
+      "id": "zero",
+      "name": "Zero哥",
       "phone": "",
-      "bio": "这是一条测试内容。"
+      "bio": "WEGO-6｜队内老四｜Zero的Cantabile"
+    },
+    {
+      "id": "xiu",
+      "name": "时雨哥",
+      "phone": "",
+      "bio": "WEGO-6｜队长、主舞"
+    },
+    {
+      "id": "wooyeon",
+      "name": "羽然哥",
+      "phone": "",
+      "bio": "WEGO-6｜队内老大"
+    },
+    {
+      "id": "taegang",
+      "name": "泰刚哥",
+      "phone": "",
+      "bio": "WEGO-6｜副唱、综艺担当"
+    },
+    {
+      "id": "manager",
+      "name": "매니저 형",
+      "phone": "",
+      "bio": "WEGO-6经纪人"
+    },
+    {
+      "id": "staff",
+      "name": "콘텐츠팀",
+      "phone": "",
+      "bio": "WEGO-6内容与直播团队"
+    },
+    {
+      "id": "mom",
+      "name": "엄마",
+      "phone": "",
+      "bio": "家人"
+    },
+    {
+      "id": "friend",
+      "name": "민서",
+      "phone": "",
+      "bio": "同公司好友"
     }
   ],
   "chats": [
     {
-      "id": "test-chat-messages",
-      "app": "messages",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-messages",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-wechat",
-      "app": "wechat",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-wechat",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-qq",
-      "app": "qq",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-qq",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-whatsapp",
-      "app": "whatsapp",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-whatsapp",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-telegram",
-      "app": "telegram",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-telegram",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-discord",
-      "app": "discord",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-discord",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-line",
-      "app": "line",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-line",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-messenger",
-      "app": "messenger",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-messenger",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-kakao",
+      "id": "kakao-group-wego6",
       "app": "kakao",
-      "title": "测试会话",
+      "title": "우리끼리 🤫",
       "participants": [
         "owner",
-        "test-contact"
+        "zero",
+        "xiu",
+        "wooyeon",
+        "taegang"
       ],
       "messages": [
         {
-          "id": "test-message-kakao",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
+          "id": "grp-001",
+          "body": "오늘 케이크 진짜 예쁘다\n今天的蛋糕真的很好看。",
+          "senderId": "zero",
+          "time": "2026-12-10 18:02",
+          "kind": "text",
+          "read": true
         },
         {
-          "id": "test-reply-kakao",
-          "body": "这是一条测试回复。",
-          "senderId": "owner"
+          "id": "grp-002",
+          "body": "형 생일이라 그런가 하루 종일 기분 좋아 ㅋㅋ\n可能因为是哥生日，我一整天心情都很好。",
+          "senderId": "owner",
+          "time": "2026-12-10 18:03",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-003",
+          "body": "쿠타 오늘 아침부터 생일 축하만 열 번 했어 ㅋㅋ ㅎㅎ\nKuta从早上开始已经祝生日快乐十次了ㅋㅋ",
+          "senderId": "taegang",
+          "time": "2026-12-10 18:05",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-004",
+          "body": "열한 번 했어. 내가 들었어!\n是十一次，我听到了。",
+          "senderId": "xiu",
+          "time": "2026-12-10 18:06",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-005",
+          "body": "쿠타 오늘 제일 신났음\nKuta今天最兴奋。",
+          "senderId": "wooyeon",
+          "time": "2026-12-10 18:07",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-006",
+          "body": "아니거든요 ㅋㅋ\n才不是呢。",
+          "senderId": "owner",
+          "time": "2026-12-10 18:09",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-007",
+          "body": "ㅋㅋㅋㅋ 귀여워 ㅎㅎ\nㅋㅋㅋㅋ好可爱。",
+          "senderId": "zero",
+          "time": "2026-12-10 18:10",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-008",
+          "body": "제로야 오늘은 네가 주인공이니까 많이 먹어!\nZero呀，今天你是主角，多吃一点。",
+          "senderId": "taegang",
+          "time": "2026-12-10 18:11",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-009",
+          "body": "피자도 먹고 싶고 과일도 먹고 싶어\n披萨也想吃，水果也想吃。",
+          "senderId": "zero",
+          "time": "2026-12-10 18:12",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-010",
+          "body": "그럼 둘 다 먹으면 되지 ㅋㅋ\n那就两个都吃不就好了。",
+          "senderId": "xiu",
+          "time": "2026-12-10 18:14",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-011",
+          "body": "케이크는 냉장고에 넣어둘게 ㅎㅎ\n蛋糕我放冰箱里。",
+          "senderId": "wooyeon",
+          "time": "2026-12-10 18:15",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-012",
+          "body": "초는 몇 개 꽂았어요?!\n插了几根蜡烛？",
+          "senderId": "owner",
+          "time": "2026-12-10 18:16",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-013",
+          "body": "하나만 꽂았어 ㅋㅋ\n只插了一根ㅋㅋ",
+          "senderId": "zero",
+          "time": "2026-12-10 18:18",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-014",
+          "body": "나이 생각하면 케이크가 모자라잖아 ㅋㅋ\n考虑到年龄，蛋糕不够吧。",
+          "senderId": "taegang",
+          "time": "2026-12-10 18:19",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-015",
+          "body": "태강아 너 오늘 조용히 해 ㅎㅎ\n泰刚啊，你今天给我安静点。",
+          "senderId": "zero",
+          "time": "2026-12-10 18:20",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-016",
+          "body": "네 어머니!\n好的，妈妈。",
+          "senderId": "taegang",
+          "time": "2026-12-10 18:22",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-017",
+          "body": "둘이 또 시작했네\n这两个人又开始了。",
+          "senderId": "xiu",
+          "time": "2026-12-10 18:23",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-018",
+          "body": "제로형 노래 오늘도 들었어요 ㅋㅋ\nZero哥，我今天也听了你的歌。",
+          "senderId": "owner",
+          "time": "2026-12-10 18:24",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-019",
+          "body": "진짜? 어떤 노래 ㅎㅎ\n真的？哪首歌？",
+          "senderId": "zero",
+          "time": "2026-12-10 18:25",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-020",
+          "body": "형이 어제 부른 거요. 너무 좋아요!\n哥昨天唱的那首。我特别喜欢。",
+          "senderId": "owner",
+          "time": "2026-12-10 18:27",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-021",
+          "body": "고마워 쿠타야. 너도 노래 많이 불러줘\n谢谢你，Kuta。你也要多唱歌。",
+          "senderId": "zero",
+          "time": "2026-12-10 18:28",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-022",
+          "body": "쿠타 노래는 진짜 맑아 ㅋㅋ\nKuta唱歌的声音真的很清澈。",
+          "senderId": "wooyeon",
+          "time": "2026-12-10 18:29",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-023",
+          "body": "맞아 듣고 있으면 기분이 좋아져 ㅎㅎ\n没错，听着心情会变好。",
+          "senderId": "taegang",
+          "time": "2026-12-10 18:31",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-024",
+          "body": "오늘 라이브 리허설 시간 확인했어?!\n今天直播彩排时间确认了吗？",
+          "senderId": "xiu",
+          "time": "2026-12-10 18:32",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-025",
+          "body": "리허설 22:00, 라이브는 내일 20:00입니다\n彩排22:00，直播是明天20:00。",
+          "senderId": "manager",
+          "time": "2026-12-10 18:33",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-026",
+          "body": "확인했습니다! ㅋㅋ\n确认了！",
+          "senderId": "owner",
+          "time": "2026-12-10 18:35",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-027",
+          "body": "내일 Cantabile 코너에서 재즈 한 곡 추천할게 ㅎㅎ\n明天Cantabile环节我会推荐一首爵士乐。",
+          "senderId": "zero",
+          "time": "2026-12-10 18:36",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-028",
+          "body": "그럼 나는 피자 추천할게!\n那我推荐披萨。",
+          "senderId": "taegang",
+          "time": "2026-12-10 18:37",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-029",
+          "body": "음악 코너라고 했잖아 ㅋㅋ\n说了是音乐环节啊ㅋㅋ",
+          "senderId": "xiu",
+          "time": "2026-12-10 18:38",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-030",
+          "body": "태강이는 먹는 얘기만 해 ㅋㅋ\n泰刚满脑子都是吃的。",
+          "senderId": "wooyeon",
+          "time": "2026-12-10 18:40",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-031",
+          "body": "음식도 예술입니다 ㅎㅎ\n食物也是艺术。",
+          "senderId": "taegang",
+          "time": "2026-12-10 18:41",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-032",
+          "body": "저는 버터떡 추천할게요!\n我推荐黄油年糕。",
+          "senderId": "owner",
+          "time": "2026-12-10 18:42",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-033",
+          "body": "또 달달한 거\n又是甜食。",
+          "senderId": "xiu",
+          "time": "2026-12-10 18:44",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-034",
+          "body": "쿠타는 콜라 안 마시잖아 ㅋㅋ\nKuta不是不喝可乐吗？",
+          "senderId": "zero",
+          "time": "2026-12-10 18:45",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-035",
+          "body": "오늘은 제로콜라 마실 거예요 ㅎㅎ\n今天我要喝零度可乐。",
+          "senderId": "owner",
+          "time": "2026-12-10 18:46",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-036",
+          "body": "한 모금도 안 마실 거면서 ㅋㅋ!\n明明一口都不会喝ㅋㅋ",
+          "senderId": "taegang",
+          "time": "2026-12-10 18:48",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-037",
+          "body": "그 마음만으로 충분해\n有这份心意就够了。",
+          "senderId": "zero",
+          "time": "2026-12-10 18:49",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-038",
+          "body": "사진 찍자 다들 모여 ㅋㅋ\n拍照吧，大家都过来。",
+          "senderId": "wooyeon",
+          "time": "2026-12-10 18:50",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-039",
+          "body": "손만 나와도 돼? ㅎㅎ\n只拍到手也可以吗？",
+          "senderId": "xiu",
+          "time": "2026-12-10 18:51",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-040",
+          "body": "저 손 예쁘게 할게요!\n我会把手摆好看的。",
+          "senderId": "owner",
+          "time": "2026-12-10 18:53",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-041",
+          "body": "손에도 포즈가 있어?\n手也有姿势吗？",
+          "senderId": "taegang",
+          "time": "2026-12-10 18:54",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-042",
+          "body": "쿠타 손 어디 갔어 ㅋㅋ ㅋㅋ\nKuta的手去哪了ㅋㅋ",
+          "senderId": "zero",
+          "time": "2026-12-10 18:55",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-043",
+          "body": "여기요 여기 ㅎㅎ\n在这里在这里。",
+          "senderId": "owner",
+          "time": "2026-12-10 18:57",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-044",
+          "body": "케이크 자르기 전에 사진 먼저!\n切蛋糕之前先拍照。",
+          "senderId": "wooyeon",
+          "time": "2026-12-10 18:58",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-045",
+          "body": "촛불 꺼진다 빨리\n蜡烛要灭了，快点。",
+          "senderId": "xiu",
+          "time": "2026-12-10 18:59",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-046",
+          "body": "소원 빌었어 ㅋㅋ\n我许好愿了。",
+          "senderId": "zero",
+          "time": "2026-12-10 19:01",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-047",
+          "body": "뭔데 뭔데 ㅎㅎ\n是什么是什么？",
+          "senderId": "taegang",
+          "time": "2026-12-10 19:02",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-048",
+          "body": "말하면 안 되지!\n说出来就不灵了。",
+          "senderId": "zero",
+          "time": "2026-12-10 19:03",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-049",
+          "body": "형 소원 꼭 이루어져요\n哥的愿望一定会实现。",
+          "senderId": "owner",
+          "time": "2026-12-10 19:04",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-050",
+          "body": "고마워. 우리 오래 노래하자 ㅋㅋ\n谢谢。我们要一直唱歌。",
+          "senderId": "zero",
+          "time": "2026-12-10 19:06",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-051",
+          "body": "그 말 좋다 ㅎㅎ\n这句话真好。",
+          "senderId": "wooyeon",
+          "time": "2026-12-10 19:07",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-052",
+          "body": "오래오래 같이 무대하자!\n一起在舞台上待很久很久吧。",
+          "senderId": "xiu",
+          "time": "2026-12-10 19:08",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-053",
+          "body": "일단 오늘 설거지 당번부터 정하자\n先决定今天谁洗碗吧。",
+          "senderId": "taegang",
+          "time": "2026-12-10 19:10",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-054",
+          "body": "가위바위보요 ㅋㅋ\n剪刀石头布吧。",
+          "senderId": "owner",
+          "time": "2026-12-10 19:11",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-055",
+          "body": "태강이는 치즈 올리지 마 ㅎㅎ\n泰刚不许放芝士。",
+          "senderId": "zero",
+          "time": "2026-12-10 19:12",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-056",
+          "body": "아직도 그 얘기야?!\n还在说那件事吗？",
+          "senderId": "taegang",
+          "time": "2026-12-10 19:14",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-057",
+          "body": "불닭에 치즈 올린 사건 ㅋㅋ\n火鸡面放芝士事件ㅋㅋ",
+          "senderId": "xiu",
+          "time": "2026-12-10 19:15",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-058",
+          "body": "제로 진짜 화났었지 ㅋㅋ\nZero当时真的生气了。",
+          "senderId": "wooyeon",
+          "time": "2026-12-10 19:16",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-059",
+          "body": "그건 취향 존중의 문제야 ㅎㅎ\n那是尊重口味的问题。",
+          "senderId": "zero",
+          "time": "2026-12-10 19:17",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-060",
+          "body": "저는 둘 다 맛있을 것 같은데요!\n我觉得两种应该都好吃。",
+          "senderId": "owner",
+          "time": "2026-12-10 19:19",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-061",
+          "body": "쿠타는 아직 어려서 몰라\nKuta还小，不懂。",
+          "senderId": "taegang",
+          "time": "2026-12-10 19:20",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-062",
+          "body": "저도 660살이에요 ㅋㅋ\n我也有660岁。",
+          "senderId": "owner",
+          "time": "2026-12-10 19:21",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-063",
+          "body": "우리 막내 오늘 말대꾸 늘었네 ㅎㅎ\n我们忙内今天顶嘴变多了。",
+          "senderId": "zero",
+          "time": "2026-12-10 19:23",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-064",
+          "body": "형이 생일이라 봐주는 거야!\n哥今天生日才放过你。",
+          "senderId": "xiu",
+          "time": "2026-12-10 19:24",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-065",
+          "body": "쿠타 내일 외투 챙겨\nKuta明天记得带外套。",
+          "senderId": "wooyeon",
+          "time": "2026-12-10 19:25",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-066",
+          "body": "맞아 내일 추워. 얇게 입지 마 ㅋㅋ\n没错，明天冷。别穿太少。",
+          "senderId": "taegang",
+          "time": "2026-12-10 19:27",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-067",
+          "body": "네에 알겠어요 ㅎㅎ\n好——知道啦。",
+          "senderId": "owner",
+          "time": "2026-12-10 19:28",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-068",
+          "body": "대답만 하지 말고 진짜 입어!\n别光嘴上答应，真的要穿。",
+          "senderId": "taegang",
+          "time": "2026-12-10 19:29",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-069",
+          "body": "엄마가 둘이네 ㅋㅋ\n有两个妈妈呢ㅋㅋ",
+          "senderId": "zero",
+          "time": "2026-12-10 19:30",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-070",
+          "body": "누가 엄마야 ㅋㅋ\n谁是妈妈。",
+          "senderId": "wooyeon",
+          "time": "2026-12-10 19:32",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-071",
+          "body": "내가 공식 엄마 담당 ㅎㅎ\n我可是官方妈妈担当。",
+          "senderId": "taegang",
+          "time": "2026-12-10 19:33",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-072",
+          "body": "그럼 난 뭐야!\n那我是什么？",
+          "senderId": "xiu",
+          "time": "2026-12-10 19:34",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-073",
+          "body": "시우형은 같이 놀아주는 형\n时雨哥是陪我玩的哥哥。",
+          "senderId": "owner",
+          "time": "2026-12-10 19:36",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-074",
+          "body": "정확하네 ㅋㅋ ㅋㅋ\n说得准确ㅋㅋ",
+          "senderId": "zero",
+          "time": "2026-12-10 19:37",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-075",
+          "body": "이제 다들 쉬자 ㅎㅎ\n大家现在休息吧。",
+          "senderId": "wooyeon",
+          "time": "2026-12-10 19:38",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-076",
+          "body": "물 마시고 자. 다들!\n喝点水再睡，大家。",
+          "senderId": "taegang",
+          "time": "2026-12-10 19:40",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-077",
+          "body": "오늘 고마웠어 얘들아\n今天谢谢大家。",
+          "senderId": "zero",
+          "time": "2026-12-10 19:41",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-078",
+          "body": "형 생일이라서 저도 고마웠어요 ㅋㅋ\n因为是哥生日，我也很开心，谢谢哥。",
+          "senderId": "owner",
+          "time": "2026-12-10 19:42",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-079",
+          "body": "오늘 케이크 진짜 예쁘다!\n今天的蛋糕真的很好看。",
+          "senderId": "zero",
+          "time": "2026-12-10 19:44",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-080",
+          "body": "형 생일이라 그런가 하루 종일 기분 좋아\n可能因为是哥生日，我一整天心情都很好。",
+          "senderId": "owner",
+          "time": "2026-12-10 19:45",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-081",
+          "body": "쿠타 오늘 아침부터 생일 축하만 열 번 했어 ㅋㅋ ㅋㅋ\nKuta从早上开始已经祝生日快乐十次了ㅋㅋ",
+          "senderId": "taegang",
+          "time": "2026-12-10 19:46",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-082",
+          "body": "열한 번 했어. 내가 들었어 ㅎㅎ\n是十一次，我听到了。",
+          "senderId": "xiu",
+          "time": "2026-12-10 19:47",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-083",
+          "body": "쿠타 오늘 제일 신났음!\nKuta今天最兴奋。",
+          "senderId": "wooyeon",
+          "time": "2026-12-10 19:49",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-084",
+          "body": "아니거든요\n才不是呢。",
+          "senderId": "owner",
+          "time": "2026-12-10 19:50",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-085",
+          "body": "ㅋㅋㅋㅋ 귀여워 ㅋㅋ\nㅋㅋㅋㅋ好可爱。",
+          "senderId": "zero",
+          "time": "2026-12-10 19:51",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-086",
+          "body": "제로야 오늘은 네가 주인공이니까 많이 먹어 ㅎㅎ\nZero呀，今天你是主角，多吃一点。",
+          "senderId": "taegang",
+          "time": "2026-12-10 19:53",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-087",
+          "body": "피자도 먹고 싶고 과일도 먹고 싶어!\n披萨也想吃，水果也想吃。",
+          "senderId": "zero",
+          "time": "2026-12-10 19:54",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-088",
+          "body": "그럼 둘 다 먹으면 되지\n那就两个都吃不就好了。",
+          "senderId": "xiu",
+          "time": "2026-12-10 19:55",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-089",
+          "body": "케이크는 냉장고에 넣어둘게 ㅋㅋ\n蛋糕我放冰箱里。",
+          "senderId": "wooyeon",
+          "time": "2026-12-10 19:57",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-090",
+          "body": "초는 몇 개 꽂았어요? ㅎㅎ\n插了几根蜡烛？",
+          "senderId": "owner",
+          "time": "2026-12-10 19:58",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-091",
+          "body": "하나만 꽂았어 ㅋㅋ!\n只插了一根ㅋㅋ",
+          "senderId": "zero",
+          "time": "2026-12-10 19:59",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-092",
+          "body": "나이 생각하면 케이크가 모자라잖아\n考虑到年龄，蛋糕不够吧。",
+          "senderId": "taegang",
+          "time": "2026-12-10 20:00",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-093",
+          "body": "태강아 너 오늘 조용히 해 ㅋㅋ\n泰刚啊，你今天给我安静点。",
+          "senderId": "zero",
+          "time": "2026-12-10 20:02",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-094",
+          "body": "네 어머니 ㅎㅎ\n好的，妈妈。",
+          "senderId": "taegang",
+          "time": "2026-12-10 20:03",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-095",
+          "body": "둘이 또 시작했네!\n这两个人又开始了。",
+          "senderId": "xiu",
+          "time": "2026-12-10 20:04",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-096",
+          "body": "제로형 노래 오늘도 들었어요\nZero哥，我今天也听了你的歌。",
+          "senderId": "owner",
+          "time": "2026-12-10 20:06",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-097",
+          "body": "진짜? 어떤 노래 ㅋㅋ\n真的？哪首歌？",
+          "senderId": "zero",
+          "time": "2026-12-10 20:07",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-098",
+          "body": "형이 어제 부른 거요. 너무 좋아요 ㅎㅎ\n哥昨天唱的那首。我特别喜欢。",
+          "senderId": "owner",
+          "time": "2026-12-10 20:08",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-099",
+          "body": "고마워 쿠타야. 너도 노래 많이 불러줘!\n谢谢你，Kuta。你也要多唱歌。",
+          "senderId": "zero",
+          "time": "2026-12-10 20:10",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-100",
+          "body": "쿠타 노래는 진짜 맑아\nKuta唱歌的声音真的很清澈。",
+          "senderId": "wooyeon",
+          "time": "2026-12-10 20:11",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-101",
+          "body": "맞아 듣고 있으면 기분이 좋아져 ㅋㅋ\n没错，听着心情会变好。",
+          "senderId": "taegang",
+          "time": "2026-12-10 20:12",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-102",
+          "body": "오늘 라이브 리허설 시간 확인했어? ㅎㅎ\n今天直播彩排时间确认了吗？",
+          "senderId": "xiu",
+          "time": "2026-12-10 20:13",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-103",
+          "body": "리허설 22:00, 라이브는 내일 20:00입니다!\n彩排22:00，直播是明天20:00。",
+          "senderId": "manager",
+          "time": "2026-12-10 20:15",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-104",
+          "body": "확인했습니다!\n确认了！",
+          "senderId": "owner",
+          "time": "2026-12-10 20:16",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-105",
+          "body": "내일 Cantabile 코너에서 재즈 한 곡 추천할게 ㅋㅋ\n明天Cantabile环节我会推荐一首爵士乐。",
+          "senderId": "zero",
+          "time": "2026-12-10 20:17",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-106",
+          "body": "그럼 나는 피자 추천할게 ㅎㅎ\n那我推荐披萨。",
+          "senderId": "taegang",
+          "time": "2026-12-10 20:19",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-107",
+          "body": "음악 코너라고 했잖아 ㅋㅋ!\n说了是音乐环节啊ㅋㅋ",
+          "senderId": "xiu",
+          "time": "2026-12-10 20:20",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-108",
+          "body": "태강이는 먹는 얘기만 해\n泰刚满脑子都是吃的。",
+          "senderId": "wooyeon",
+          "time": "2026-12-10 20:21",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-109",
+          "body": "음식도 예술입니다 ㅋㅋ\n食物也是艺术。",
+          "senderId": "taegang",
+          "time": "2026-12-10 20:23",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-110",
+          "body": "저는 버터떡 추천할게요 ㅎㅎ\n我推荐黄油年糕。",
+          "senderId": "owner",
+          "time": "2026-12-10 20:24",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-111",
+          "body": "또 달달한 거!\n又是甜食。",
+          "senderId": "xiu",
+          "time": "2026-12-10 20:25",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-112",
+          "body": "쿠타는 콜라 안 마시잖아\nKuta不是不喝可乐吗？",
+          "senderId": "zero",
+          "time": "2026-12-10 20:26",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-113",
+          "body": "오늘은 제로콜라 마실 거예요 ㅋㅋ\n今天我要喝零度可乐。",
+          "senderId": "owner",
+          "time": "2026-12-10 20:28",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-114",
+          "body": "한 모금도 안 마실 거면서 ㅋㅋ ㅎㅎ\n明明一口都不会喝ㅋㅋ",
+          "senderId": "taegang",
+          "time": "2026-12-10 20:29",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-115",
+          "body": "그 마음만으로 충분해!\n有这份心意就够了。",
+          "senderId": "zero",
+          "time": "2026-12-10 20:30",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-116",
+          "body": "사진 찍자 다들 모여\n拍照吧，大家都过来。",
+          "senderId": "wooyeon",
+          "time": "2026-12-10 20:32",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-117",
+          "body": "손만 나와도 돼? ㅋㅋ\n只拍到手也可以吗？",
+          "senderId": "xiu",
+          "time": "2026-12-10 20:33",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-118",
+          "body": "저 손 예쁘게 할게요 ㅎㅎ\n我会把手摆好看的。",
+          "senderId": "owner",
+          "time": "2026-12-10 20:34",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-119",
+          "body": "손에도 포즈가 있어?!\n手也有姿势吗？",
+          "senderId": "taegang",
+          "time": "2026-12-10 20:36",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-120",
+          "body": "쿠타 손 어디 갔어 ㅋㅋ\nKuta的手去哪了ㅋㅋ",
+          "senderId": "zero",
+          "time": "2026-12-10 20:37",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-121",
+          "body": "여기요 여기 ㅋㅋ\n在这里在这里。",
+          "senderId": "owner",
+          "time": "2026-12-10 20:38",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-122",
+          "body": "케이크 자르기 전에 사진 먼저 ㅎㅎ\n切蛋糕之前先拍照。",
+          "senderId": "wooyeon",
+          "time": "2026-12-10 20:39",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-123",
+          "body": "촛불 꺼진다 빨리!\n蜡烛要灭了，快点。",
+          "senderId": "xiu",
+          "time": "2026-12-10 20:41",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-124",
+          "body": "소원 빌었어\n我许好愿了。",
+          "senderId": "zero",
+          "time": "2026-12-10 20:42",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-125",
+          "body": "뭔데 뭔데 ㅋㅋ\n是什么是什么？",
+          "senderId": "taegang",
+          "time": "2026-12-10 20:43",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-126",
+          "body": "말하면 안 되지 ㅎㅎ\n说出来就不灵了。",
+          "senderId": "zero",
+          "time": "2026-12-10 20:45",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-127",
+          "body": "형 소원 꼭 이루어져요!\n哥的愿望一定会实现。",
+          "senderId": "owner",
+          "time": "2026-12-10 20:46",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-128",
+          "body": "고마워. 우리 오래 노래하자\n谢谢。我们要一直唱歌。",
+          "senderId": "zero",
+          "time": "2026-12-10 20:47",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-129",
+          "body": "그 말 좋다 ㅋㅋ\n这句话真好。",
+          "senderId": "wooyeon",
+          "time": "2026-12-10 20:49",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-130",
+          "body": "오래오래 같이 무대하자 ㅎㅎ\n一起在舞台上待很久很久吧。",
+          "senderId": "xiu",
+          "time": "2026-12-10 20:50",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-131",
+          "body": "일단 오늘 설거지 당번부터 정하자!\n先决定今天谁洗碗吧。",
+          "senderId": "taegang",
+          "time": "2026-12-10 20:51",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-132",
+          "body": "가위바위보요\n剪刀石头布吧。",
+          "senderId": "owner",
+          "time": "2026-12-10 20:52",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-133",
+          "body": "태강이는 치즈 올리지 마 ㅋㅋ\n泰刚不许放芝士。",
+          "senderId": "zero",
+          "time": "2026-12-10 20:54",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-134",
+          "body": "아직도 그 얘기야? ㅎㅎ\n还在说那件事吗？",
+          "senderId": "taegang",
+          "time": "2026-12-10 20:55",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-135",
+          "body": "불닭에 치즈 올린 사건 ㅋㅋ!\n火鸡面放芝士事件ㅋㅋ",
+          "senderId": "xiu",
+          "time": "2026-12-10 20:56",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-136",
+          "body": "제로 진짜 화났었지\nZero当时真的生气了。",
+          "senderId": "wooyeon",
+          "time": "2026-12-10 20:58",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-137",
+          "body": "그건 취향 존중의 문제야 ㅋㅋ\n那是尊重口味的问题。",
+          "senderId": "zero",
+          "time": "2026-12-10 20:59",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-138",
+          "body": "저는 둘 다 맛있을 것 같은데요 ㅎㅎ\n我觉得两种应该都好吃。",
+          "senderId": "owner",
+          "time": "2026-12-10 21:00",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-139",
+          "body": "쿠타는 아직 어려서 몰라!\nKuta还小，不懂。",
+          "senderId": "taegang",
+          "time": "2026-12-10 21:02",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-140",
+          "body": "저도 660살이에요\n我也有660岁。",
+          "senderId": "owner",
+          "time": "2026-12-10 21:03",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-141",
+          "body": "우리 막내 오늘 말대꾸 늘었네 ㅋㅋ\n我们忙内今天顶嘴变多了。",
+          "senderId": "zero",
+          "time": "2026-12-10 21:04",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-142",
+          "body": "형이 생일이라 봐주는 거야 ㅎㅎ\n哥今天生日才放过你。",
+          "senderId": "xiu",
+          "time": "2026-12-10 21:05",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-143",
+          "body": "쿠타 내일 외투 챙겨!\nKuta明天记得带外套。",
+          "senderId": "wooyeon",
+          "time": "2026-12-10 21:07",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-144",
+          "body": "맞아 내일 추워. 얇게 입지 마\n没错，明天冷。别穿太少。",
+          "senderId": "taegang",
+          "time": "2026-12-10 21:08",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-145",
+          "body": "네에 알겠어요 ㅋㅋ\n好——知道啦。",
+          "senderId": "owner",
+          "time": "2026-12-10 21:09",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-146",
+          "body": "대답만 하지 말고 진짜 입어 ㅎㅎ\n别光嘴上答应，真的要穿。",
+          "senderId": "taegang",
+          "time": "2026-12-10 21:11",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-147",
+          "body": "엄마가 둘이네 ㅋㅋ!\n有两个妈妈呢ㅋㅋ",
+          "senderId": "zero",
+          "time": "2026-12-10 21:12",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-148",
+          "body": "잘 자 얘들아\n大家晚安。",
+          "senderId": "wooyeon",
+          "time": "2026-12-10 21:13",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-149",
+          "body": "생일 축하했어 다시\n再说一次，生日快乐。",
+          "senderId": "owner",
+          "time": "2026-12-10 21:14",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "grp-150",
+          "body": "고마워 쿠타야\n谢谢你，Kuta。",
+          "senderId": "zero",
+          "time": "2026-12-10 21:15",
+          "kind": "text",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "kakao-zero-dm",
+      "app": "kakao",
+      "title": "Zero哥",
+      "participants": [
+        "owner",
+        "zero"
+      ],
+      "messages": [
+        {
+          "id": "zero-dm-001",
+          "body": "형 노래 진짜 좋아해요\n我真的很喜欢哥唱歌。",
+          "senderId": "owner",
+          "time": "2026-12-10 10:12",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-002",
+          "body": "갑자기? ㅋㅋ 고마워\n突然说这个？ㅋㅋ谢谢你。",
+          "senderId": "zero",
+          "time": "2026-12-10 10:16",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-003",
+          "body": "오늘도 계속 들었어요\n我今天也一直在听。",
+          "senderId": "owner",
+          "time": "2026-12-10 10:21",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-004",
+          "body": "어떤 부분이 제일 좋아?\n最喜欢哪一部分？",
+          "senderId": "zero",
+          "time": "2026-12-10 10:25",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-005",
+          "body": "형 목소리 나오는 부분 전부요\n哥声音出现的所有部分。",
+          "senderId": "owner",
+          "time": "2026-12-10 10:30",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-006",
+          "body": "그렇게 말하면 부끄럽잖아\n你这么说我会害羞的。",
+          "senderId": "zero",
+          "time": "2026-12-10 10:34",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-007",
+          "body": "진짜인데요\n我说真的。",
+          "senderId": "owner",
+          "time": "2026-12-10 10:39",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-008",
+          "body": "쿠타 노래도 좋아해\n我也喜欢Kuta唱歌。",
+          "senderId": "zero",
+          "time": "2026-12-10 10:43",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-009",
+          "body": "제가요?\n我吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 10:48",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-010",
+          "body": "응. 네가 노래 부르는 모습은 되게 소중해\n嗯。你唱歌的样子特别珍贵。",
+          "senderId": "zero",
+          "time": "2026-12-10 10:52",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-011",
+          "body": "목소리도 정말 순수하고\n声音也特别纯真。",
+          "senderId": "zero",
+          "time": "2026-12-10 10:57",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-012",
+          "body": "그 말 오래 기억할게요\n我会把这句话记很久。",
+          "senderId": "owner",
+          "time": "2026-12-10 11:01",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-013",
+          "body": "그냥 네가 노래할 때 편안해 보여서 좋아\n只是因为你唱歌时看起来很自在，我很喜欢。",
+          "senderId": "zero",
+          "time": "2026-12-10 11:06",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-014",
+          "body": "형 앞에서는 더 많이 부를게요\n以后在哥面前唱更多。",
+          "senderId": "owner",
+          "time": "2026-12-10 11:10",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-015",
+          "body": "약속이다\n说好了。",
+          "senderId": "zero",
+          "time": "2026-12-10 11:15",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-016",
+          "body": "오늘 하루 종일 생일이라서 좋았어요\n今天一整天因为是哥生日都很开心。",
+          "senderId": "owner",
+          "time": "2026-12-10 11:19",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-017",
+          "body": "내 생일인데 네가 더 신났어 ㅋㅋ\n明明是我的生日，你比我还兴奋ㅋㅋ",
+          "senderId": "zero",
+          "time": "2026-12-10 11:24",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-018",
+          "body": "맞아요\n是的。",
+          "senderId": "owner",
+          "time": "2026-12-10 11:28",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-019",
+          "body": "아까 제로콜라 마신다고 했지?\n你刚才说要喝零度可乐来着？",
+          "senderId": "zero",
+          "time": "2026-12-10 11:33",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-020",
+          "body": "네. 형 생일이니까요\n嗯，因为是哥生日。",
+          "senderId": "owner",
+          "time": "2026-12-10 11:37",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-021",
+          "body": "근데 너 콜라 안 마시잖아\n可是你不是不喝可乐吗？",
+          "senderId": "zero",
+          "time": "2026-12-10 11:42",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-022",
+          "body": "오늘은 마음으로 마실게요\n今天我用心喝。",
+          "senderId": "owner",
+          "time": "2026-12-10 11:46",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-023",
+          "body": "ㅋㅋㅋㅋ 그게 뭐야\nㅋㅋㅋㅋ那是什么啊。",
+          "senderId": "zero",
+          "time": "2026-12-10 11:51",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-024",
+          "body": "형이 웃었으니까 성공\n哥笑了，所以成功了。",
+          "senderId": "owner",
+          "time": "2026-12-10 11:55",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-025",
+          "body": "쿠타 진짜 초등학생 같다\nKuta真的像小学生一样。",
+          "senderId": "zero",
+          "time": "2026-12-10 12:00",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-026",
+          "body": "형도요\n哥也是。",
+          "senderId": "owner",
+          "time": "2026-12-10 12:04",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-027",
+          "body": "나? 나는 어른이야\n我？我是大人。",
+          "senderId": "zero",
+          "time": "2026-12-10 12:09",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-028",
+          "body": "아까 케이크 앞에서 제일 신났잖아요\n刚才在蛋糕前明明哥最兴奋。",
+          "senderId": "owner",
+          "time": "2026-12-10 12:13",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-029",
+          "body": "그건 생일이라서 그래\n那是因为生日嘛。",
+          "senderId": "zero",
+          "time": "2026-12-10 12:18",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-030",
+          "body": "내일 Cantabile 라이브 기대돼요\n我很期待明天的Cantabile直播。",
+          "senderId": "owner",
+          "time": "2026-12-10 12:22",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-031",
+          "body": "재즈 곡 하나 준비했어\n我准备了一首爵士乐。",
+          "senderId": "zero",
+          "time": "2026-12-10 12:27",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-032",
+          "body": "형이 직접 고른 거예요?\n是哥亲自选的吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 12:31",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-033",
+          "body": "응. 오늘 DailyLog에도 적었어\n嗯，今天也写进DailyLog了。",
+          "senderId": "zero",
+          "time": "2026-12-10 12:36",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-034",
+          "body": "형은 매일 기록해서 대단해요\n哥每天都记录，真的很厉害。",
+          "senderId": "owner",
+          "time": "2026-12-10 12:40",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-035",
+          "body": "나중에 다시 읽으면 그날이 생각나거든\n以后重新读的时候，就会想起那一天。",
+          "senderId": "zero",
+          "time": "2026-12-10 12:45",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-036",
+          "body": "저도 한번 해볼까요\n我也试试看吧。",
+          "senderId": "owner",
+          "time": "2026-12-10 12:49",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-037",
+          "body": "좋지. 짧게라도 괜찮아\n好啊，哪怕很短也没关系。",
+          "senderId": "zero",
+          "time": "2026-12-10 12:54",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-038",
+          "body": "오늘은 형 생일이라고 쓸래요\n今天我想写哥的生日。",
+          "senderId": "owner",
+          "time": "2026-12-10 12:58",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-039",
+          "body": "그럼 오늘은 좋은 날로 저장해줘\n那就把今天存成美好的一天吧。",
+          "senderId": "zero",
+          "time": "2026-12-10 13:02",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-040",
+          "body": "네. 저장 완료\n好，保存完成。",
+          "senderId": "owner",
+          "time": "2026-12-10 13:07",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-041",
+          "body": "아 맞다 케이크 남겨놨어\n啊对了，给你留了蛋糕。",
+          "senderId": "zero",
+          "time": "2026-12-10 13:11",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-042",
+          "body": "진짜요?\n真的吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 13:16",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-043",
+          "body": "응. 너무 늦게 먹지 말고\n嗯。别太晚吃。",
+          "senderId": "zero",
+          "time": "2026-12-10 13:20",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-044",
+          "body": "형도 과일 먹어요\n哥也要吃水果。",
+          "senderId": "owner",
+          "time": "2026-12-10 13:25",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-045",
+          "body": "알겠어 ㅋㅋ\n知道了ㅋㅋ",
+          "senderId": "zero",
+          "time": "2026-12-10 13:29",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-046",
+          "body": "형 오늘 많이 울었어요?\n哥今天哭了很多吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 13:34",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-047",
+          "body": "안 울었어\n没哭。",
+          "senderId": "zero",
+          "time": "2026-12-10 13:38",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-048",
+          "body": "눈 빨개졌던데요\n可是眼睛都红了。",
+          "senderId": "owner",
+          "time": "2026-12-10 13:43",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-049",
+          "body": "조명이 그랬어\n是灯光的问题。",
+          "senderId": "zero",
+          "time": "2026-12-10 13:47",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-050",
+          "body": "네네\n好好好。",
+          "senderId": "owner",
+          "time": "2026-12-10 13:52",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-051",
+          "body": "너 지금 웃고 있지\n你现在在笑吧。",
+          "senderId": "zero",
+          "time": "2026-12-10 13:56",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-052",
+          "body": "조금요\n一点点。",
+          "senderId": "owner",
+          "time": "2026-12-10 14:01",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-053",
+          "body": "나도 조금\n我也一点点。",
+          "senderId": "zero",
+          "time": "2026-12-10 14:05",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-054",
+          "body": "형 노래 진짜 좋아해요 ㅋㅋ\n我真的很喜欢哥唱歌。",
+          "senderId": "owner",
+          "time": "2026-12-10 14:10",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-055",
+          "body": "갑자기? ㅋㅋ 고마워 ㅋㅋ\n突然说这个？ㅋㅋ谢谢你。",
+          "senderId": "zero",
+          "time": "2026-12-10 14:14",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-056",
+          "body": "오늘도 계속 들었어요 ㅋㅋ\n我今天也一直在听。",
+          "senderId": "owner",
+          "time": "2026-12-10 14:19",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-057",
+          "body": "어떤 부분이 제일 좋아? ㅋㅋ\n最喜欢哪一部分？",
+          "senderId": "zero",
+          "time": "2026-12-10 14:23",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-058",
+          "body": "형 목소리 나오는 부분 전부요 ㅋㅋ\n哥声音出现的所有部分。",
+          "senderId": "owner",
+          "time": "2026-12-10 14:28",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-059",
+          "body": "그렇게 말하면 부끄럽잖아 ㅋㅋ\n你这么说我会害羞的。",
+          "senderId": "zero",
+          "time": "2026-12-10 14:32",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-060",
+          "body": "진짜인데요 ㅋㅋ\n我说真的。",
+          "senderId": "owner",
+          "time": "2026-12-10 14:37",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-061",
+          "body": "쿠타 노래도 좋아해 ㅋㅋ\n我也喜欢Kuta唱歌。",
+          "senderId": "zero",
+          "time": "2026-12-10 14:41",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-062",
+          "body": "제가요? ㅋㅋ\n我吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 14:46",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-063",
+          "body": "응. 네가 노래 부르는 모습은 되게 소중해 ㅋㅋ\n嗯。你唱歌的样子特别珍贵。",
+          "senderId": "zero",
+          "time": "2026-12-10 14:50",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-064",
+          "body": "목소리도 정말 순수하고 ㅋㅋ\n声音也特别纯真。",
+          "senderId": "zero",
+          "time": "2026-12-10 14:55",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-065",
+          "body": "그 말 오래 기억할게요 ㅋㅋ\n我会把这句话记很久。",
+          "senderId": "owner",
+          "time": "2026-12-10 14:59",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-066",
+          "body": "그냥 네가 노래할 때 편안해 보여서 좋아 ㅋㅋ\n只是因为你唱歌时看起来很自在，我很喜欢。",
+          "senderId": "zero",
+          "time": "2026-12-10 15:04",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-067",
+          "body": "형 앞에서는 더 많이 부를게요 ㅋㅋ\n以后在哥面前唱更多。",
+          "senderId": "owner",
+          "time": "2026-12-10 15:08",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-068",
+          "body": "약속이다 ㅋㅋ\n说好了。",
+          "senderId": "zero",
+          "time": "2026-12-10 15:13",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-069",
+          "body": "오늘 하루 종일 생일이라서 좋았어요 ㅋㅋ\n今天一整天因为是哥生日都很开心。",
+          "senderId": "owner",
+          "time": "2026-12-10 15:17",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-070",
+          "body": "내 생일인데 네가 더 신났어 ㅋㅋ ㅋㅋ\n明明是我的生日，你比我还兴奋ㅋㅋ",
+          "senderId": "zero",
+          "time": "2026-12-10 15:22",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-071",
+          "body": "맞아요 ㅋㅋ\n是的。",
+          "senderId": "owner",
+          "time": "2026-12-10 15:26",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-072",
+          "body": "아까 제로콜라 마신다고 했지? ㅋㅋ\n你刚才说要喝零度可乐来着？",
+          "senderId": "zero",
+          "time": "2026-12-10 15:31",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-073",
+          "body": "네. 형 생일이니까요 ㅋㅋ\n嗯，因为是哥生日。",
+          "senderId": "owner",
+          "time": "2026-12-10 15:35",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-074",
+          "body": "근데 너 콜라 안 마시잖아 ㅋㅋ\n可是你不是不喝可乐吗？",
+          "senderId": "zero",
+          "time": "2026-12-10 15:40",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-075",
+          "body": "오늘은 마음으로 마실게요 ㅋㅋ\n今天我用心喝。",
+          "senderId": "owner",
+          "time": "2026-12-10 15:44",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-076",
+          "body": "ㅋㅋㅋㅋ 그게 뭐야 ㅋㅋ\nㅋㅋㅋㅋ那是什么啊。",
+          "senderId": "zero",
+          "time": "2026-12-10 15:48",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-077",
+          "body": "형이 웃었으니까 성공 ㅋㅋ\n哥笑了，所以成功了。",
+          "senderId": "owner",
+          "time": "2026-12-10 15:53",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-078",
+          "body": "쿠타 진짜 초등학생 같다 ㅋㅋ\nKuta真的像小学生一样。",
+          "senderId": "zero",
+          "time": "2026-12-10 15:57",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-079",
+          "body": "형도요 ㅋㅋ\n哥也是。",
+          "senderId": "owner",
+          "time": "2026-12-10 16:02",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-080",
+          "body": "나? 나는 어른이야 ㅋㅋ\n我？我是大人。",
+          "senderId": "zero",
+          "time": "2026-12-10 16:06",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-081",
+          "body": "아까 케이크 앞에서 제일 신났잖아요 ㅋㅋ\n刚才在蛋糕前明明哥最兴奋。",
+          "senderId": "owner",
+          "time": "2026-12-10 16:11",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-082",
+          "body": "그건 생일이라서 그래 ㅋㅋ\n那是因为生日嘛。",
+          "senderId": "zero",
+          "time": "2026-12-10 16:15",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-083",
+          "body": "내일 Cantabile 라이브 기대돼요 ㅋㅋ\n我很期待明天的Cantabile直播。",
+          "senderId": "owner",
+          "time": "2026-12-10 16:20",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-084",
+          "body": "재즈 곡 하나 준비했어 ㅋㅋ\n我准备了一首爵士乐。",
+          "senderId": "zero",
+          "time": "2026-12-10 16:24",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-085",
+          "body": "형이 직접 고른 거예요? ㅋㅋ\n是哥亲自选的吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 16:29",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-086",
+          "body": "응. 오늘 DailyLog에도 적었어 ㅋㅋ\n嗯，今天也写进DailyLog了。",
+          "senderId": "zero",
+          "time": "2026-12-10 16:33",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-087",
+          "body": "형은 매일 기록해서 대단해요 ㅋㅋ\n哥每天都记录，真的很厉害。",
+          "senderId": "owner",
+          "time": "2026-12-10 16:38",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-088",
+          "body": "나중에 다시 읽으면 그날이 생각나거든 ㅋㅋ\n以后重新读的时候，就会想起那一天。",
+          "senderId": "zero",
+          "time": "2026-12-10 16:42",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-089",
+          "body": "저도 한번 해볼까요 ㅋㅋ\n我也试试看吧。",
+          "senderId": "owner",
+          "time": "2026-12-10 16:47",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-090",
+          "body": "좋지. 짧게라도 괜찮아 ㅋㅋ\n好啊，哪怕很短也没关系。",
+          "senderId": "zero",
+          "time": "2026-12-10 16:51",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-091",
+          "body": "오늘은 형 생일이라고 쓸래요 ㅋㅋ\n今天我想写哥的生日。",
+          "senderId": "owner",
+          "time": "2026-12-10 16:56",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-092",
+          "body": "그럼 오늘은 좋은 날로 저장해줘 ㅋㅋ\n那就把今天存成美好的一天吧。",
+          "senderId": "zero",
+          "time": "2026-12-10 17:00",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-093",
+          "body": "네. 저장 완료 ㅋㅋ\n好，保存完成。",
+          "senderId": "owner",
+          "time": "2026-12-10 17:05",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-094",
+          "body": "아 맞다 케이크 남겨놨어 ㅋㅋ\n啊对了，给你留了蛋糕。",
+          "senderId": "zero",
+          "time": "2026-12-10 17:09",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-095",
+          "body": "진짜요? ㅋㅋ\n真的吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 17:14",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-096",
+          "body": "응. 너무 늦게 먹지 말고 ㅋㅋ\n嗯。别太晚吃。",
+          "senderId": "zero",
+          "time": "2026-12-10 17:18",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-097",
+          "body": "형도 과일 먹어요 ㅋㅋ\n哥也要吃水果。",
+          "senderId": "owner",
+          "time": "2026-12-10 17:23",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-098",
+          "body": "알겠어 ㅋㅋ ㅋㅋ\n知道了ㅋㅋ",
+          "senderId": "zero",
+          "time": "2026-12-10 17:27",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-099",
+          "body": "형 오늘 많이 울었어요? ㅋㅋ\n哥今天哭了很多吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 17:32",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-100",
+          "body": "안 울었어 ㅋㅋ\n没哭。",
+          "senderId": "zero",
+          "time": "2026-12-10 17:36",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-101",
+          "body": "눈 빨개졌던데요 ㅋㅋ\n可是眼睛都红了。",
+          "senderId": "owner",
+          "time": "2026-12-10 17:41",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-102",
+          "body": "조명이 그랬어 ㅋㅋ\n是灯光的问题。",
+          "senderId": "zero",
+          "time": "2026-12-10 17:45",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-103",
+          "body": "네네 ㅋㅋ\n好好好。",
+          "senderId": "owner",
+          "time": "2026-12-10 17:50",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-104",
+          "body": "너 지금 웃고 있지 ㅋㅋ\n你现在在笑吧。",
+          "senderId": "zero",
+          "time": "2026-12-10 17:54",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-105",
+          "body": "조금요 ㅋㅋ\n一点点。",
+          "senderId": "owner",
+          "time": "2026-12-10 17:59",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-106",
+          "body": "나도 조금 ㅋㅋ\n我也一点点。",
+          "senderId": "zero",
+          "time": "2026-12-10 18:03",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-107",
+          "body": "형 노래 진짜 좋아해요 ㅎㅎ\n我真的很喜欢哥唱歌。",
+          "senderId": "owner",
+          "time": "2026-12-10 18:08",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-108",
+          "body": "갑자기? ㅋㅋ 고마워 ㅎㅎ\n突然说这个？ㅋㅋ谢谢你。",
+          "senderId": "zero",
+          "time": "2026-12-10 18:12",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-109",
+          "body": "오늘도 계속 들었어요 ㅎㅎ\n我今天也一直在听。",
+          "senderId": "owner",
+          "time": "2026-12-10 18:17",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-110",
+          "body": "어떤 부분이 제일 좋아? ㅎㅎ\n最喜欢哪一部分？",
+          "senderId": "zero",
+          "time": "2026-12-10 18:21",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-111",
+          "body": "형 목소리 나오는 부분 전부요 ㅎㅎ\n哥声音出现的所有部分。",
+          "senderId": "owner",
+          "time": "2026-12-10 18:26",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-112",
+          "body": "그렇게 말하면 부끄럽잖아 ㅎㅎ\n你这么说我会害羞的。",
+          "senderId": "zero",
+          "time": "2026-12-10 18:30",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-113",
+          "body": "진짜인데요 ㅎㅎ\n我说真的。",
+          "senderId": "owner",
+          "time": "2026-12-10 18:34",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-114",
+          "body": "쿠타 노래도 좋아해 ㅎㅎ\n我也喜欢Kuta唱歌。",
+          "senderId": "zero",
+          "time": "2026-12-10 18:39",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-115",
+          "body": "제가요? ㅎㅎ\n我吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 18:43",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-116",
+          "body": "응. 네가 노래 부르는 모습은 되게 소중해 ㅎㅎ\n嗯。你唱歌的样子特别珍贵。",
+          "senderId": "zero",
+          "time": "2026-12-10 18:48",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-117",
+          "body": "목소리도 정말 순수하고 ㅎㅎ\n声音也特别纯真。",
+          "senderId": "zero",
+          "time": "2026-12-10 18:52",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-118",
+          "body": "그 말 오래 기억할게요 ㅎㅎ\n我会把这句话记很久。",
+          "senderId": "owner",
+          "time": "2026-12-10 18:57",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-119",
+          "body": "그냥 네가 노래할 때 편안해 보여서 좋아 ㅎㅎ\n只是因为你唱歌时看起来很自在，我很喜欢。",
+          "senderId": "zero",
+          "time": "2026-12-10 19:01",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-120",
+          "body": "형 앞에서는 더 많이 부를게요 ㅎㅎ\n以后在哥面前唱更多。",
+          "senderId": "owner",
+          "time": "2026-12-10 19:06",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-121",
+          "body": "약속이다 ㅎㅎ\n说好了。",
+          "senderId": "zero",
+          "time": "2026-12-10 19:10",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-122",
+          "body": "오늘 하루 종일 생일이라서 좋았어요 ㅎㅎ\n今天一整天因为是哥生日都很开心。",
+          "senderId": "owner",
+          "time": "2026-12-10 19:15",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-123",
+          "body": "내 생일인데 네가 더 신났어 ㅋㅋ ㅎㅎ\n明明是我的生日，你比我还兴奋ㅋㅋ",
+          "senderId": "zero",
+          "time": "2026-12-10 19:19",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-124",
+          "body": "맞아요 ㅎㅎ\n是的。",
+          "senderId": "owner",
+          "time": "2026-12-10 19:24",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-125",
+          "body": "아까 제로콜라 마신다고 했지? ㅎㅎ\n你刚才说要喝零度可乐来着？",
+          "senderId": "zero",
+          "time": "2026-12-10 19:28",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-126",
+          "body": "네. 형 생일이니까요 ㅎㅎ\n嗯，因为是哥生日。",
+          "senderId": "owner",
+          "time": "2026-12-10 19:33",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-127",
+          "body": "근데 너 콜라 안 마시잖아 ㅎㅎ\n可是你不是不喝可乐吗？",
+          "senderId": "zero",
+          "time": "2026-12-10 19:37",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-128",
+          "body": "오늘은 마음으로 마실게요 ㅎㅎ\n今天我用心喝。",
+          "senderId": "owner",
+          "time": "2026-12-10 19:42",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-129",
+          "body": "ㅋㅋㅋㅋ 그게 뭐야 ㅎㅎ\nㅋㅋㅋㅋ那是什么啊。",
+          "senderId": "zero",
+          "time": "2026-12-10 19:46",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-130",
+          "body": "형이 웃었으니까 성공 ㅎㅎ\n哥笑了，所以成功了。",
+          "senderId": "owner",
+          "time": "2026-12-10 19:51",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-131",
+          "body": "쿠타 진짜 초등학생 같다 ㅎㅎ\nKuta真的像小学生一样。",
+          "senderId": "zero",
+          "time": "2026-12-10 19:55",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-132",
+          "body": "형도요 ㅎㅎ\n哥也是。",
+          "senderId": "owner",
+          "time": "2026-12-10 20:00",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-133",
+          "body": "나? 나는 어른이야 ㅎㅎ\n我？我是大人。",
+          "senderId": "zero",
+          "time": "2026-12-10 20:04",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-134",
+          "body": "아까 케이크 앞에서 제일 신났잖아요 ㅎㅎ\n刚才在蛋糕前明明哥最兴奋。",
+          "senderId": "owner",
+          "time": "2026-12-10 20:09",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-135",
+          "body": "그건 생일이라서 그래 ㅎㅎ\n那是因为生日嘛。",
+          "senderId": "zero",
+          "time": "2026-12-10 20:13",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-136",
+          "body": "내일 Cantabile 라이브 기대돼요 ㅎㅎ\n我很期待明天的Cantabile直播。",
+          "senderId": "owner",
+          "time": "2026-12-10 20:18",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-137",
+          "body": "재즈 곡 하나 준비했어 ㅎㅎ\n我准备了一首爵士乐。",
+          "senderId": "zero",
+          "time": "2026-12-10 20:22",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-138",
+          "body": "형이 직접 고른 거예요? ㅎㅎ\n是哥亲自选的吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 20:27",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-139",
+          "body": "응. 오늘 DailyLog에도 적었어 ㅎㅎ\n嗯，今天也写进DailyLog了。",
+          "senderId": "zero",
+          "time": "2026-12-10 20:31",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-140",
+          "body": "형은 매일 기록해서 대단해요 ㅎㅎ\n哥每天都记录，真的很厉害。",
+          "senderId": "owner",
+          "time": "2026-12-10 20:36",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-141",
+          "body": "나중에 다시 읽으면 그날이 생각나거든 ㅎㅎ\n以后重新读的时候，就会想起那一天。",
+          "senderId": "zero",
+          "time": "2026-12-10 20:40",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-142",
+          "body": "저도 한번 해볼까요 ㅎㅎ\n我也试试看吧。",
+          "senderId": "owner",
+          "time": "2026-12-10 20:45",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-143",
+          "body": "좋지. 짧게라도 괜찮아 ㅎㅎ\n好啊，哪怕很短也没关系。",
+          "senderId": "zero",
+          "time": "2026-12-10 20:49",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-144",
+          "body": "오늘은 형 생일이라고 쓸래요 ㅎㅎ\n今天我想写哥的生日。",
+          "senderId": "owner",
+          "time": "2026-12-10 20:54",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-145",
+          "body": "그럼 오늘은 좋은 날로 저장해줘 ㅎㅎ\n那就把今天存成美好的一天吧。",
+          "senderId": "zero",
+          "time": "2026-12-10 20:58",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-146",
+          "body": "네. 저장 완료 ㅎㅎ\n好，保存完成。",
+          "senderId": "owner",
+          "time": "2026-12-10 21:03",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-147",
+          "body": "아 맞다 케이크 남겨놨어 ㅎㅎ\n啊对了，给你留了蛋糕。",
+          "senderId": "zero",
+          "time": "2026-12-10 21:07",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-148",
+          "body": "진짜요? ㅎㅎ\n真的吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 21:12",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-149",
+          "body": "응. 너무 늦게 먹지 말고 ㅎㅎ\n嗯。别太晚吃。",
+          "senderId": "zero",
+          "time": "2026-12-10 21:16",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "zero-dm-150",
+          "body": "이따가 케이크 먹을 거야?\n等会儿要吃蛋糕吗？",
+          "senderId": "zero",
+          "time": "2026-12-10 21:17",
+          "kind": "text",
+          "read": false
+        }
+      ]
+    },
+    {
+      "id": "kakao-taegang-dm",
+      "app": "kakao",
+      "title": "泰刚哥",
+      "participants": [
+        "owner",
+        "taegang"
+      ],
+      "messages": [
+        {
+          "id": "tae-dm-001",
+          "body": "쿠타야 오늘 바람 차다\nKuta呀，今天风很凉。",
+          "senderId": "taegang",
+          "time": "2026-12-10 08:15",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-002",
+          "body": "괜찮아요 저 안 추워요\n没关系，我不冷。",
+          "senderId": "owner",
+          "time": "2026-12-10 08:20",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-003",
+          "body": "그 말 믿을 수가 없어\n你这句话一点都不可信。",
+          "senderId": "taegang",
+          "time": "2026-12-10 08:25",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-004",
+          "body": "겉옷 입었어?\n外套穿了吗？",
+          "senderId": "taegang",
+          "time": "2026-12-10 08:30",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-005",
+          "body": "얇은 거 하나 입었어요\n我穿了一件薄的。",
+          "senderId": "owner",
+          "time": "2026-12-10 08:36",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-006",
+          "body": "그게 얇다고. 하나 더 입어\n那件就是薄的，再多穿一件。",
+          "senderId": "taegang",
+          "time": "2026-12-10 08:41",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-007",
+          "body": "네에\n好——",
+          "senderId": "owner",
+          "time": "2026-12-10 08:46",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-008",
+          "body": "대답만 하지 말고 진짜로\n别光答应，要真的穿。",
+          "senderId": "taegang",
+          "time": "2026-12-10 08:51",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-009",
+          "body": "알겠어요 엄마\n知道了，妈妈。",
+          "senderId": "owner",
+          "time": "2026-12-10 08:56",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-010",
+          "body": "엄마 말 잘 들어야지 ㅋㅋ\n要乖乖听妈妈的话ㅋㅋ",
+          "senderId": "taegang",
+          "time": "2026-12-10 09:01",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-011",
+          "body": "태강형 오늘도 잔소리해요\n泰刚哥今天也在唠叨。",
+          "senderId": "owner",
+          "time": "2026-12-10 09:06",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-012",
+          "body": "감기 걸리면 네가 손해야\n感冒了吃亏的是你。",
+          "senderId": "taegang",
+          "time": "2026-12-10 09:12",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-013",
+          "body": "형이 약도 챙겨줄 거예요?\n哥还会帮我准备药吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 09:17",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-014",
+          "body": "당연하지. 근데 안 아픈 게 제일 좋아\n当然。不过最重要的是别生病。",
+          "senderId": "taegang",
+          "time": "2026-12-10 09:22",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-015",
+          "body": "저녁 먹었어요?\n哥吃晚饭了吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 09:27",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-016",
+          "body": "먹었지. 너는?\n吃了。你呢？",
+          "senderId": "taegang",
+          "time": "2026-12-10 09:32",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-017",
+          "body": "아직요\n还没。",
+          "senderId": "owner",
+          "time": "2026-12-10 09:37",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-018",
+          "body": "밥부터 먹어. 디저트는 그다음\n先吃饭。甜点放在后面。",
+          "senderId": "taegang",
+          "time": "2026-12-10 09:42",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-019",
+          "body": "버터떡 먹고 싶어요\n我想吃黄油年糕。",
+          "senderId": "owner",
+          "time": "2026-12-10 09:48",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-020",
+          "body": "밥 먹고 같이 찾아보자\n吃完饭一起找。",
+          "senderId": "taegang",
+          "time": "2026-12-10 09:53",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-021",
+          "body": "좋아요\n好呀。",
+          "senderId": "owner",
+          "time": "2026-12-10 09:58",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-022",
+          "body": "내일 라이브 전에 목 풀어\n明天直播前记得开嗓。",
+          "senderId": "taegang",
+          "time": "2026-12-10 10:03",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-023",
+          "body": "형도 노래 연습해요?\n哥也要练歌吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 10:08",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-024",
+          "body": "응. 오늘은 피아노도 조금 쳤어\n嗯，今天还弹了一会儿钢琴。",
+          "senderId": "taegang",
+          "time": "2026-12-10 10:13",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-025",
+          "body": "들려주세요\n弹给我听吧。",
+          "senderId": "owner",
+          "time": "2026-12-10 10:18",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-026",
+          "body": "다음에. 지금은 쉬어\n下次吧。现在先休息。",
+          "senderId": "taegang",
+          "time": "2026-12-10 10:24",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-027",
+          "body": "형 진짜 엄마 같아요\n哥真的很像妈妈。",
+          "senderId": "owner",
+          "time": "2026-12-10 10:29",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-028",
+          "body": "인정받았다 ㅋㅋ\n得到认证了ㅋㅋ",
+          "senderId": "taegang",
+          "time": "2026-12-10 10:34",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-029",
+          "body": "쿠타야 오늘 바람 차다 ㅋㅋ\nKuta呀，今天风很凉。",
+          "senderId": "taegang",
+          "time": "2026-12-10 10:39",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-030",
+          "body": "괜찮아요 저 안 추워요 ㅋㅋ\n没关系，我不冷。",
+          "senderId": "owner",
+          "time": "2026-12-10 10:44",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-031",
+          "body": "그 말 믿을 수가 없어 ㅋㅋ\n你这句话一点都不可信。",
+          "senderId": "taegang",
+          "time": "2026-12-10 10:49",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-032",
+          "body": "겉옷 입었어? ㅋㅋ\n外套穿了吗？",
+          "senderId": "taegang",
+          "time": "2026-12-10 10:54",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-033",
+          "body": "얇은 거 하나 입었어요 ㅋㅋ\n我穿了一件薄的。",
+          "senderId": "owner",
+          "time": "2026-12-10 11:00",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-034",
+          "body": "그게 얇다고. 하나 더 입어 ㅋㅋ\n那件就是薄的，再多穿一件。",
+          "senderId": "taegang",
+          "time": "2026-12-10 11:05",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-035",
+          "body": "네에 ㅋㅋ\n好——",
+          "senderId": "owner",
+          "time": "2026-12-10 11:10",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-036",
+          "body": "대답만 하지 말고 진짜로 ㅋㅋ\n别光答应，要真的穿。",
+          "senderId": "taegang",
+          "time": "2026-12-10 11:15",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-037",
+          "body": "알겠어요 엄마 ㅋㅋ\n知道了，妈妈。",
+          "senderId": "owner",
+          "time": "2026-12-10 11:20",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-038",
+          "body": "엄마 말 잘 들어야지 ㅋㅋ ㅋㅋ\n要乖乖听妈妈的话ㅋㅋ",
+          "senderId": "taegang",
+          "time": "2026-12-10 11:25",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-039",
+          "body": "태강형 오늘도 잔소리해요 ㅋㅋ\n泰刚哥今天也在唠叨。",
+          "senderId": "owner",
+          "time": "2026-12-10 11:30",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-040",
+          "body": "감기 걸리면 네가 손해야 ㅋㅋ\n感冒了吃亏的是你。",
+          "senderId": "taegang",
+          "time": "2026-12-10 11:36",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-041",
+          "body": "형이 약도 챙겨줄 거예요? ㅋㅋ\n哥还会帮我准备药吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 11:41",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-042",
+          "body": "당연하지. 근데 안 아픈 게 제일 좋아 ㅋㅋ\n当然。不过最重要的是别生病。",
+          "senderId": "taegang",
+          "time": "2026-12-10 11:46",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-043",
+          "body": "저녁 먹었어요? ㅋㅋ\n哥吃晚饭了吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 11:51",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-044",
+          "body": "먹었지. 너는? ㅋㅋ\n吃了。你呢？",
+          "senderId": "taegang",
+          "time": "2026-12-10 11:56",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-045",
+          "body": "아직요 ㅋㅋ\n还没。",
+          "senderId": "owner",
+          "time": "2026-12-10 12:01",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-046",
+          "body": "밥부터 먹어. 디저트는 그다음 ㅋㅋ\n先吃饭。甜点放在后面。",
+          "senderId": "taegang",
+          "time": "2026-12-10 12:06",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-047",
+          "body": "버터떡 먹고 싶어요 ㅋㅋ\n我想吃黄油年糕。",
+          "senderId": "owner",
+          "time": "2026-12-10 12:12",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-048",
+          "body": "밥 먹고 같이 찾아보자 ㅋㅋ\n吃完饭一起找。",
+          "senderId": "taegang",
+          "time": "2026-12-10 12:17",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-049",
+          "body": "좋아요 ㅋㅋ\n好呀。",
+          "senderId": "owner",
+          "time": "2026-12-10 12:22",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-050",
+          "body": "내일 라이브 전에 목 풀어 ㅋㅋ\n明天直播前记得开嗓。",
+          "senderId": "taegang",
+          "time": "2026-12-10 12:27",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-051",
+          "body": "형도 노래 연습해요? ㅋㅋ\n哥也要练歌吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 12:32",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-052",
+          "body": "응. 오늘은 피아노도 조금 쳤어 ㅋㅋ\n嗯，今天还弹了一会儿钢琴。",
+          "senderId": "taegang",
+          "time": "2026-12-10 12:37",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-053",
+          "body": "들려주세요 ㅋㅋ\n弹给我听吧。",
+          "senderId": "owner",
+          "time": "2026-12-10 12:42",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-054",
+          "body": "다음에. 지금은 쉬어 ㅋㅋ\n下次吧。现在先休息。",
+          "senderId": "taegang",
+          "time": "2026-12-10 12:48",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-055",
+          "body": "형 진짜 엄마 같아요 ㅋㅋ\n哥真的很像妈妈。",
+          "senderId": "owner",
+          "time": "2026-12-10 12:53",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-056",
+          "body": "인정받았다 ㅋㅋ ㅋㅋ\n得到认证了ㅋㅋ",
+          "senderId": "taegang",
+          "time": "2026-12-10 12:58",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-057",
+          "body": "쿠타야 오늘 바람 차다 ㅎㅎ\nKuta呀，今天风很凉。",
+          "senderId": "taegang",
+          "time": "2026-12-10 13:03",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-058",
+          "body": "괜찮아요 저 안 추워요 ㅎㅎ\n没关系，我不冷。",
+          "senderId": "owner",
+          "time": "2026-12-10 13:08",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-059",
+          "body": "그 말 믿을 수가 없어 ㅎㅎ\n你这句话一点都不可信。",
+          "senderId": "taegang",
+          "time": "2026-12-10 13:13",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-060",
+          "body": "겉옷 입었어? ㅎㅎ\n外套穿了吗？",
+          "senderId": "taegang",
+          "time": "2026-12-10 13:18",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-061",
+          "body": "얇은 거 하나 입었어요 ㅎㅎ\n我穿了一件薄的。",
+          "senderId": "owner",
+          "time": "2026-12-10 13:24",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-062",
+          "body": "그게 얇다고. 하나 더 입어 ㅎㅎ\n那件就是薄的，再多穿一件。",
+          "senderId": "taegang",
+          "time": "2026-12-10 13:29",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-063",
+          "body": "네에 ㅎㅎ\n好——",
+          "senderId": "owner",
+          "time": "2026-12-10 13:34",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-064",
+          "body": "대답만 하지 말고 진짜로 ㅎㅎ\n别光答应，要真的穿。",
+          "senderId": "taegang",
+          "time": "2026-12-10 13:39",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-065",
+          "body": "알겠어요 엄마 ㅎㅎ\n知道了，妈妈。",
+          "senderId": "owner",
+          "time": "2026-12-10 13:44",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-066",
+          "body": "엄마 말 잘 들어야지 ㅋㅋ ㅎㅎ\n要乖乖听妈妈的话ㅋㅋ",
+          "senderId": "taegang",
+          "time": "2026-12-10 13:49",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-067",
+          "body": "태강형 오늘도 잔소리해요 ㅎㅎ\n泰刚哥今天也在唠叨。",
+          "senderId": "owner",
+          "time": "2026-12-10 13:54",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-068",
+          "body": "감기 걸리면 네가 손해야 ㅎㅎ\n感冒了吃亏的是你。",
+          "senderId": "taegang",
+          "time": "2026-12-10 14:00",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-069",
+          "body": "형이 약도 챙겨줄 거예요? ㅎㅎ\n哥还会帮我准备药吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 14:05",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-070",
+          "body": "당연하지. 근데 안 아픈 게 제일 좋아 ㅎㅎ\n当然。不过最重要的是别生病。",
+          "senderId": "taegang",
+          "time": "2026-12-10 14:10",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-071",
+          "body": "저녁 먹었어요? ㅎㅎ\n哥吃晚饭了吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 14:15",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-072",
+          "body": "먹었지. 너는? ㅎㅎ\n吃了。你呢？",
+          "senderId": "taegang",
+          "time": "2026-12-10 14:20",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-073",
+          "body": "아직요 ㅎㅎ\n还没。",
+          "senderId": "owner",
+          "time": "2026-12-10 14:25",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-074",
+          "body": "밥부터 먹어. 디저트는 그다음 ㅎㅎ\n先吃饭。甜点放在后面。",
+          "senderId": "taegang",
+          "time": "2026-12-10 14:30",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-075",
+          "body": "버터떡 먹고 싶어요 ㅎㅎ\n我想吃黄油年糕。",
+          "senderId": "owner",
+          "time": "2026-12-10 14:36",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-076",
+          "body": "밥 먹고 같이 찾아보자 ㅎㅎ\n吃完饭一起找。",
+          "senderId": "taegang",
+          "time": "2026-12-10 14:41",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-077",
+          "body": "좋아요 ㅎㅎ\n好呀。",
+          "senderId": "owner",
+          "time": "2026-12-10 14:46",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-078",
+          "body": "내일 라이브 전에 목 풀어 ㅎㅎ\n明天直播前记得开嗓。",
+          "senderId": "taegang",
+          "time": "2026-12-10 14:51",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-079",
+          "body": "형도 노래 연습해요? ㅎㅎ\n哥也要练歌吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 14:56",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-080",
+          "body": "응. 오늘은 피아노도 조금 쳤어 ㅎㅎ\n嗯，今天还弹了一会儿钢琴。",
+          "senderId": "taegang",
+          "time": "2026-12-10 15:01",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-081",
+          "body": "들려주세요 ㅎㅎ\n弹给我听吧。",
+          "senderId": "owner",
+          "time": "2026-12-10 15:06",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-082",
+          "body": "다음에. 지금은 쉬어 ㅎㅎ\n下次吧。现在先休息。",
+          "senderId": "taegang",
+          "time": "2026-12-10 15:11",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-083",
+          "body": "형 진짜 엄마 같아요 ㅎㅎ\n哥真的很像妈妈。",
+          "senderId": "owner",
+          "time": "2026-12-10 15:17",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-084",
+          "body": "인정받았다 ㅋㅋ ㅎㅎ\n得到认证了ㅋㅋ",
+          "senderId": "taegang",
+          "time": "2026-12-10 15:22",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-085",
+          "body": "쿠타야 오늘 바람 차다~\nKuta呀，今天风很凉。",
+          "senderId": "taegang",
+          "time": "2026-12-10 15:27",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-086",
+          "body": "괜찮아요 저 안 추워요~\n没关系，我不冷。",
+          "senderId": "owner",
+          "time": "2026-12-10 15:32",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-087",
+          "body": "그 말 믿을 수가 없어~\n你这句话一点都不可信。",
+          "senderId": "taegang",
+          "time": "2026-12-10 15:37",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-088",
+          "body": "겉옷 입었어?~\n外套穿了吗？",
+          "senderId": "taegang",
+          "time": "2026-12-10 15:42",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-089",
+          "body": "얇은 거 하나 입었어요~\n我穿了一件薄的。",
+          "senderId": "owner",
+          "time": "2026-12-10 15:47",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-090",
+          "body": "그게 얇다고. 하나 더 입어~\n那件就是薄的，再多穿一件。",
+          "senderId": "taegang",
+          "time": "2026-12-10 15:53",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-091",
+          "body": "네에~\n好——",
+          "senderId": "owner",
+          "time": "2026-12-10 15:58",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-092",
+          "body": "대답만 하지 말고 진짜로~\n别光答应，要真的穿。",
+          "senderId": "taegang",
+          "time": "2026-12-10 16:03",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-093",
+          "body": "알겠어요 엄마~\n知道了，妈妈。",
+          "senderId": "owner",
+          "time": "2026-12-10 16:08",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-094",
+          "body": "엄마 말 잘 들어야지 ㅋㅋ~\n要乖乖听妈妈的话ㅋㅋ",
+          "senderId": "taegang",
+          "time": "2026-12-10 16:13",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-095",
+          "body": "태강형 오늘도 잔소리해요~\n泰刚哥今天也在唠叨。",
+          "senderId": "owner",
+          "time": "2026-12-10 16:18",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-096",
+          "body": "감기 걸리면 네가 손해야~\n感冒了吃亏的是你。",
+          "senderId": "taegang",
+          "time": "2026-12-10 16:23",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-097",
+          "body": "형이 약도 챙겨줄 거예요?~\n哥还会帮我准备药吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 16:29",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-098",
+          "body": "당연하지. 근데 안 아픈 게 제일 좋아~\n当然。不过最重要的是别生病。",
+          "senderId": "taegang",
+          "time": "2026-12-10 16:34",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-099",
+          "body": "저녁 먹었어요?~\n哥吃晚饭了吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 16:39",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-100",
+          "body": "먹었지. 너는?~\n吃了。你呢？",
+          "senderId": "taegang",
+          "time": "2026-12-10 16:44",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-101",
+          "body": "아직요~\n还没。",
+          "senderId": "owner",
+          "time": "2026-12-10 16:49",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-102",
+          "body": "밥부터 먹어. 디저트는 그다음~\n先吃饭。甜点放在后面。",
+          "senderId": "taegang",
+          "time": "2026-12-10 16:54",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-103",
+          "body": "버터떡 먹고 싶어요~\n我想吃黄油年糕。",
+          "senderId": "owner",
+          "time": "2026-12-10 16:59",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-104",
+          "body": "밥 먹고 같이 찾아보자~\n吃完饭一起找。",
+          "senderId": "taegang",
+          "time": "2026-12-10 17:05",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-105",
+          "body": "좋아요~\n好呀。",
+          "senderId": "owner",
+          "time": "2026-12-10 17:10",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-106",
+          "body": "내일 라이브 전에 목 풀어~\n明天直播前记得开嗓。",
+          "senderId": "taegang",
+          "time": "2026-12-10 17:15",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-107",
+          "body": "형도 노래 연습해요?~\n哥也要练歌吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 17:20",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-108",
+          "body": "응. 오늘은 피아노도 조금 쳤어~\n嗯，今天还弹了一会儿钢琴。",
+          "senderId": "taegang",
+          "time": "2026-12-10 17:25",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-109",
+          "body": "들려주세요~\n弹给我听吧。",
+          "senderId": "owner",
+          "time": "2026-12-10 17:30",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-110",
+          "body": "다음에. 지금은 쉬어~\n下次吧。现在先休息。",
+          "senderId": "taegang",
+          "time": "2026-12-10 17:35",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-111",
+          "body": "형 진짜 엄마 같아요~\n哥真的很像妈妈。",
+          "senderId": "owner",
+          "time": "2026-12-10 17:41",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-112",
+          "body": "인정받았다 ㅋㅋ~\n得到认证了ㅋㅋ",
+          "senderId": "taegang",
+          "time": "2026-12-10 17:46",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-113",
+          "body": "쿠타야 오늘 바람 차다\nKuta呀，今天风很凉。",
+          "senderId": "taegang",
+          "time": "2026-12-10 17:51",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-114",
+          "body": "괜찮아요 저 안 추워요\n没关系，我不冷。",
+          "senderId": "owner",
+          "time": "2026-12-10 17:56",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-115",
+          "body": "그 말 믿을 수가 없어\n你这句话一点都不可信。",
+          "senderId": "taegang",
+          "time": "2026-12-10 18:01",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-116",
+          "body": "겉옷 입었어?\n外套穿了吗？",
+          "senderId": "taegang",
+          "time": "2026-12-10 18:06",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-117",
+          "body": "얇은 거 하나 입었어요\n我穿了一件薄的。",
+          "senderId": "owner",
+          "time": "2026-12-10 18:11",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-118",
+          "body": "그게 얇다고. 하나 더 입어\n那件就是薄的，再多穿一件。",
+          "senderId": "taegang",
+          "time": "2026-12-10 18:17",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-119",
+          "body": "네에\n好——",
+          "senderId": "owner",
+          "time": "2026-12-10 18:22",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-120",
+          "body": "대답만 하지 말고 진짜로\n别光答应，要真的穿。",
+          "senderId": "taegang",
+          "time": "2026-12-10 18:27",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-121",
+          "body": "알겠어요 엄마\n知道了，妈妈。",
+          "senderId": "owner",
+          "time": "2026-12-10 18:32",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-122",
+          "body": "엄마 말 잘 들어야지 ㅋㅋ\n要乖乖听妈妈的话ㅋㅋ",
+          "senderId": "taegang",
+          "time": "2026-12-10 18:37",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-123",
+          "body": "태강형 오늘도 잔소리해요\n泰刚哥今天也在唠叨。",
+          "senderId": "owner",
+          "time": "2026-12-10 18:42",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-124",
+          "body": "감기 걸리면 네가 손해야\n感冒了吃亏的是你。",
+          "senderId": "taegang",
+          "time": "2026-12-10 18:47",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-125",
+          "body": "형이 약도 챙겨줄 거예요?\n哥还会帮我准备药吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 18:53",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-126",
+          "body": "당연하지. 근데 안 아픈 게 제일 좋아\n当然。不过最重要的是别生病。",
+          "senderId": "taegang",
+          "time": "2026-12-10 18:58",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-127",
+          "body": "저녁 먹었어요?\n哥吃晚饭了吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 19:03",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-128",
+          "body": "먹었지. 너는?\n吃了。你呢？",
+          "senderId": "taegang",
+          "time": "2026-12-10 19:08",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-129",
+          "body": "아직요\n还没。",
+          "senderId": "owner",
+          "time": "2026-12-10 19:13",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-130",
+          "body": "밥부터 먹어. 디저트는 그다음\n先吃饭。甜点放在后面。",
+          "senderId": "taegang",
+          "time": "2026-12-10 19:18",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-131",
+          "body": "버터떡 먹고 싶어요\n我想吃黄油年糕。",
+          "senderId": "owner",
+          "time": "2026-12-10 19:23",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-132",
+          "body": "밥 먹고 같이 찾아보자\n吃完饭一起找。",
+          "senderId": "taegang",
+          "time": "2026-12-10 19:29",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-133",
+          "body": "좋아요\n好呀。",
+          "senderId": "owner",
+          "time": "2026-12-10 19:34",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-134",
+          "body": "내일 라이브 전에 목 풀어\n明天直播前记得开嗓。",
+          "senderId": "taegang",
+          "time": "2026-12-10 19:39",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-135",
+          "body": "형도 노래 연습해요?\n哥也要练歌吗？",
+          "senderId": "owner",
+          "time": "2026-12-10 19:44",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-136",
+          "body": "응. 오늘은 피아노도 조금 쳤어\n嗯，今天还弹了一会儿钢琴。",
+          "senderId": "taegang",
+          "time": "2026-12-10 19:49",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-137",
+          "body": "들려주세요\n弹给我听吧。",
+          "senderId": "owner",
+          "time": "2026-12-10 19:54",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-138",
+          "body": "다음에. 지금은 쉬어\n下次吧。现在先休息。",
+          "senderId": "taegang",
+          "time": "2026-12-10 19:59",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-139",
+          "body": "형 진짜 엄마 같아요\n哥真的很像妈妈。",
+          "senderId": "owner",
+          "time": "2026-12-10 20:05",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-140",
+          "body": "인정받았다 ㅋㅋ\n得到认证了ㅋㅋ",
+          "senderId": "taegang",
+          "time": "2026-12-10 20:10",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-141",
+          "body": "쿠타야 오늘 바람 차다 ㅋㅋ\nKuta呀，今天风很凉。",
+          "senderId": "taegang",
+          "time": "2026-12-10 20:15",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-142",
+          "body": "괜찮아요 저 안 추워요 ㅋㅋ\n没关系，我不冷。",
+          "senderId": "owner",
+          "time": "2026-12-10 20:20",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-143",
+          "body": "그 말 믿을 수가 없어 ㅋㅋ\n你这句话一点都不可信。",
+          "senderId": "taegang",
+          "time": "2026-12-10 20:25",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-144",
+          "body": "겉옷 입었어? ㅋㅋ\n外套穿了吗？",
+          "senderId": "taegang",
+          "time": "2026-12-10 20:30",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-145",
+          "body": "얇은 거 하나 입었어요 ㅋㅋ\n我穿了一件薄的。",
+          "senderId": "owner",
+          "time": "2026-12-10 20:35",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-146",
+          "body": "그게 얇다고. 하나 더 입어 ㅋㅋ\n那件就是薄的，再多穿一件。",
+          "senderId": "taegang",
+          "time": "2026-12-10 20:41",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-147",
+          "body": "네에 ㅋㅋ\n好——",
+          "senderId": "owner",
+          "time": "2026-12-10 20:46",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-148",
+          "body": "대답만 하지 말고 진짜로 ㅋㅋ\n别光答应，要真的穿。",
+          "senderId": "taegang",
+          "time": "2026-12-10 20:51",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-149",
+          "body": "알겠어요 엄마 ㅋㅋ\n知道了，妈妈。",
+          "senderId": "owner",
+          "time": "2026-12-10 20:56",
+          "kind": "text",
+          "read": true
+        },
+        {
+          "id": "tae-dm-150",
+          "body": "외투 챙겼지? 진짜 확인한다\n外套带了吧？我真的会检查的。",
+          "senderId": "taegang",
+          "time": "2026-12-10 20:58",
+          "kind": "text",
+          "read": false
         }
       ]
     }
   ],
   "content": {
-    "phone": [
-      {
-        "id": "test-item-phone",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "contacts": [
-      {
-        "id": "test-item-contacts",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
     "photos": [
       {
-        "id": "test-item-photos",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "camera": [
+        "id": "photo-cake",
+        "title": "IMG_1210_2035.jpg",
+        "body": "附件预览｜蓝白奶油蛋糕，插着一根蜡烛。五个人的手从画面边缘伸进来，照片角落有一块轻微模糊。",
+        "time": "2026-12-10 20:35",
+        "sender": "空汰",
+        "kind": "image"
+      },
       {
-        "id": "test-item-camera",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "safari": [
+        "id": "photo-studio",
+        "title": "练习室镜子",
+        "body": "附件预览｜练习室镜面里能看到五个人的身影，画面没有清晰人脸。",
+        "time": "2026-12-10 16:42",
+        "sender": "空汰",
+        "kind": "image"
+      },
       {
-        "id": "test-item-safari",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
+        "id": "photo-cup",
+        "title": "오늘의 컵",
+        "body": "附件预览｜桌上两杯饮料，一杯是茶饮，另一杯贴着Zero的名字。",
+        "time": "2026-12-10 14:08",
+        "sender": "空汰",
+        "kind": "image"
+      },
+      {
+        "id": "photo-pineapple",
+        "title": "🍍",
+        "body": "附件预览｜一张菠萝贴纸，旁边写着“Zero”。",
+        "time": "2026-12-10 12:10",
+        "sender": "空汰",
+        "kind": "image"
+      },
+      {
+        "id": "photo-snack",
+        "title": "간식",
+        "body": "附件预览｜一袋水果和披萨盒的桌面照片。",
+        "time": "2026-12-10 19:50",
+        "sender": "空汰",
+        "kind": "image"
       }
     ],
     "notes": [
       {
-        "id": "test-item-notes",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
+        "id": "note-kuta-today",
+        "title": "12/10",
+        "body": "Zero哥生日。今天要记得再说一次生日快乐。\n他说不用准备很多，但还是想让他开心。\n今天也想听他唱歌。",
+        "time": "2026-12-10 09:10",
+        "sender": "空汰",
+        "kind": "note"
+      },
+      {
+        "id": "note-live",
+        "title": "라이브 준비",
+        "body": "明天 20:00 WEGO-6 直播。\n- 充电\n- 确认耳返\n- 练习自我介绍\n- 记得带外套",
+        "time": "2026-12-10 11:30",
+        "sender": "空汰",
+        "kind": "note"
+      },
+      {
+        "id": "note-zero-song",
+        "title": "Zero哥唱歌",
+        "body": "我真的很喜欢Zero哥唱歌。\n想把今天听到的那段记下来。",
+        "time": "2026-12-10 18:45",
+        "sender": "空汰",
+        "kind": "note"
+      },
+      {
+        "id": "note-shopping",
+        "title": "买东西",
+        "body": "茶泡饭、黄油年糕、十分糖奶茶、护手霜。",
+        "time": "2026-12-10 17:12",
+        "sender": "空汰",
+        "kind": "note"
+      },
+      {
+        "id": "note-cantabile",
+        "title": "Cantabile",
+        "body": "Cantabile = 如歌地。\nZero哥说，希望一起度过的时间像唱歌一样开心。",
+        "time": "2026-12-10 20:10",
+        "sender": "空汰",
+        "kind": "note"
+      },
+      {
+        "id": "note-room",
+        "title": "宿舍",
+        "body": "香薰蜡烛快用完了。羽然哥送的那款。",
+        "time": "2026-12-10 21:01",
+        "sender": "空汰",
+        "kind": "note"
+      },
+      {
+        "id": "note-cold",
+        "title": "天气",
+        "body": "明天降温。泰刚哥和羽然哥都提醒我要穿厚一点。",
+        "time": "2026-12-10 21:05",
+        "sender": "空汰",
+        "kind": "note"
+      },
+      {
+        "id": "note-ideas",
+        "title": "直播想法",
+        "body": "如果直播时能和大家一起唱一小段就好了。",
+        "time": "2026-12-10 21:09",
+        "sender": "空汰",
+        "kind": "note"
+      },
+      {
+        "id": "note-grocery",
+        "title": "便利店",
+        "body": "水果、牛奶、麦片、零度可乐（给Zero哥）。",
+        "time": "2026-12-10 21:11",
+        "sender": "空汰",
+        "kind": "note"
+      },
+      {
+        "id": "note-memory",
+        "title": "今天",
+        "body": "今天真的很开心。",
+        "time": "2026-12-10 21:16",
+        "sender": "空汰",
+        "kind": "note"
       }
     ],
     "calendar": [
       {
-        "id": "test-item-calendar",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
+        "id": "cal-birthday",
+        "title": "Zero生日",
+        "body": "Zero生日｜蛋糕、晚餐、生日祝福。",
+        "time": "2026-12-10 2026-12-10 00:00",
+        "sender": "日历",
+        "kind": "event"
+      },
+      {
+        "id": "cal-live",
+        "title": "WEGO-6直播",
+        "body": "团体直播｜20:00｜直播间彩排 22:00。",
+        "time": "2026-12-10 2026-12-11 20:00",
+        "sender": "内容组",
+        "kind": "event"
+      },
+      {
+        "id": "cal-cantabile",
+        "title": "Zero的Cantabile",
+        "body": "音乐分享栏目｜爵士特别篇。",
+        "time": "2026-12-10 2026-12-12 19:30",
+        "sender": "内容组",
+        "kind": "event"
+      },
+      {
+        "id": "cal-xiu-school",
+        "title": "Xiu School",
+        "body": "舞蹈教学直播。",
+        "time": "2026-12-10 2026-12-13 20:00",
+        "sender": "时雨哥",
+        "kind": "event"
+      },
+      {
+        "id": "cal-practice",
+        "title": "团体练习",
+        "body": "舞台走位与编舞复习。",
+        "time": "2026-12-10 2026-12-14 14:00",
+        "sender": "经纪人",
+        "kind": "event"
+      },
+      {
+        "id": "cal-record",
+        "title": "录音",
+        "body": "副歌和声录制。",
+        "time": "2026-12-10 2026-12-15 16:00",
+        "sender": "制作组",
+        "kind": "event"
+      },
+      {
+        "id": "cal-content",
+        "title": "短视频拍摄",
+        "body": "团体挑战视频拍摄。",
+        "time": "2026-12-10 2026-12-16 13:00",
+        "sender": "内容组",
+        "kind": "event"
+      },
+      {
+        "id": "cal-interview",
+        "title": "采访",
+        "body": "线上采访与拍摄。",
+        "time": "2026-12-10 2026-12-17 11:00",
+        "sender": "经纪人",
+        "kind": "event"
+      },
+      {
+        "id": "cal-radio",
+        "title": "电台",
+        "body": "团体电台录制。",
+        "time": "2026-12-10 2026-12-18 18:00",
+        "sender": "经纪人",
+        "kind": "event"
+      },
+      {
+        "id": "cal-rest",
+        "title": "休息日",
+        "body": "暂定休息。",
+        "time": "2026-12-10 2026-12-19 00:00",
+        "sender": "日历",
+        "kind": "event"
+      },
+      {
+        "id": "cal-live2",
+        "title": "周末直播",
+        "body": "粉丝问答与小游戏。",
+        "time": "2026-12-10 2026-12-20 20:00",
+        "sender": "内容组",
+        "kind": "event"
+      },
+      {
+        "id": "cal-dance",
+        "title": "舞蹈练习",
+        "body": "Xiu School新舞段。",
+        "time": "2026-12-10 2026-12-21 15:00",
+        "sender": "时雨哥",
+        "kind": "event"
+      },
+      {
+        "id": "cal-photo",
+        "title": "概念照拍摄",
+        "body": "个人与团体概念照。",
+        "time": "2026-12-10 2026-12-22 10:00",
+        "sender": "经纪人",
+        "kind": "event"
+      },
+      {
+        "id": "cal-song",
+        "title": "歌曲讨论",
+        "body": "新歌demo讨论。",
+        "time": "2026-12-10 2026-12-23 17:00",
+        "sender": "制作组",
+        "kind": "event"
+      },
+      {
+        "id": "cal-holiday",
+        "title": "年末内容会议",
+        "body": "年末直播与特别内容企划。",
+        "time": "2026-12-10 2026-12-24 14:00",
+        "sender": "内容组",
+        "kind": "event"
       }
     ],
-    "mail": [
+    "phone": [
       {
-        "id": "test-item-mail",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "clock": [
+        "id": "call-01",
+        "title": "Zero哥",
+        "body": "已接来电 · 3分12秒",
+        "time": "2026-12-10 20:48",
+        "sender": "Zero哥",
+        "kind": "call",
+        "meta": {
+          "phone": "",
+          "status": "answered"
+        }
+      },
       {
-        "id": "test-item-clock",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "reminders": [
+        "id": "call-02",
+        "title": "泰刚哥",
+        "body": "已接来电 · 1分08秒",
+        "time": "2026-12-10 18:12",
+        "sender": "泰刚哥",
+        "kind": "call",
+        "meta": {
+          "phone": "",
+          "status": "answered"
+        }
+      },
       {
-        "id": "test-item-reminders",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "files": [
+        "id": "call-03",
+        "title": "羽然哥",
+        "body": "已接来电 · 4分20秒",
+        "time": "2026-12-10 16:05",
+        "sender": "羽然哥",
+        "kind": "call",
+        "meta": {
+          "phone": "",
+          "status": "answered"
+        }
+      },
       {
-        "id": "test-item-files",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "music": [
+        "id": "call-04",
+        "title": "时雨哥",
+        "body": "未接来电",
+        "time": "2026-12-10 14:35",
+        "sender": "时雨哥",
+        "kind": "call",
+        "meta": {
+          "phone": "",
+          "status": "missed"
+        }
+      },
       {
-        "id": "test-item-music",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "maps": [
+        "id": "call-05",
+        "title": "매니저 형",
+        "body": "已接来电 · 2分01秒",
+        "time": "2026-12-10 13:20",
+        "sender": "매니저 형",
+        "kind": "call",
+        "meta": {
+          "phone": "",
+          "status": "answered"
+        }
+      },
       {
-        "id": "test-item-maps",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "weather": [
+        "id": "call-06",
+        "title": "엄마",
+        "body": "已接来电 · 6分40秒",
+        "time": "2026-12-10 12:04",
+        "sender": "엄마",
+        "kind": "call",
+        "meta": {
+          "phone": "",
+          "status": "answered"
+        }
+      },
       {
-        "id": "test-item-weather",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "wallet": [
+        "id": "call-07",
+        "title": "Zero哥",
+        "body": "呼出 · 0分32秒",
+        "time": "2026-12-10 11:40",
+        "sender": "空汰",
+        "kind": "call",
+        "meta": {
+          "phone": "",
+          "status": "outgoing"
+        }
+      },
       {
-        "id": "test-item-wallet",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "health": [
+        "id": "call-08",
+        "title": "콘텐츠팀",
+        "body": "已接来电 · 0分55秒",
+        "time": "2026-12-10 10:22",
+        "sender": "콘텐츠팀",
+        "kind": "call",
+        "meta": {
+          "phone": "",
+          "status": "answered"
+        }
+      },
       {
-        "id": "test-item-health",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "find": [
+        "id": "call-09",
+        "title": "泰刚哥",
+        "body": "已接来电 · 2分44秒",
+        "time": "2026-12-10 2026-12-09 22:14",
+        "sender": "泰刚哥",
+        "kind": "call",
+        "meta": {
+          "phone": "",
+          "status": "answered"
+        }
+      },
       {
-        "id": "test-item-find",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "calculator": [
+        "id": "call-10",
+        "title": "羽然哥",
+        "body": "已接来电 · 1分18秒",
+        "time": "2026-12-10 2026-12-09 20:02",
+        "sender": "羽然哥",
+        "kind": "call",
+        "meta": {
+          "phone": "",
+          "status": "answered"
+        }
+      },
       {
-        "id": "test-item-calculator",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "settings": [
+        "id": "call-11",
+        "title": "时雨哥",
+        "body": "已接来电 · 5分03秒",
+        "time": "2026-12-10 2026-12-09 18:31",
+        "sender": "时雨哥",
+        "kind": "call",
+        "meta": {
+          "phone": "",
+          "status": "answered"
+        }
+      },
       {
-        "id": "test-item-settings",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "weibo": [
+        "id": "call-12",
+        "title": "Zero哥",
+        "body": "未接来电",
+        "time": "2026-12-10 2026-12-09 17:12",
+        "sender": "Zero哥",
+        "kind": "call",
+        "meta": {
+          "phone": "",
+          "status": "missed"
+        }
+      },
       {
-        "id": "test-item-weibo",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "redbook": [
+        "id": "call-13",
+        "title": "엄마",
+        "body": "呼出 · 7分10秒",
+        "time": "2026-12-10 2026-12-08 21:05",
+        "sender": "空汰",
+        "kind": "call",
+        "meta": {
+          "phone": "",
+          "status": "outgoing"
+        }
+      },
       {
-        "id": "test-item-redbook",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "douyin": [
+        "id": "call-14",
+        "title": "매니저 형",
+        "body": "已接来电 · 1分55秒",
+        "time": "2026-12-10 2026-12-08 16:25",
+        "sender": "매니저 형",
+        "kind": "call",
+        "meta": {
+          "phone": "",
+          "status": "answered"
+        }
+      },
       {
-        "id": "test-item-douyin",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "bilibili": [
-      {
-        "id": "test-item-bilibili",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "alipay": [
-      {
-        "id": "test-item-alipay",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "taobao": [
-      {
-        "id": "test-item-taobao",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "netease": [
-      {
-        "id": "test-item-netease",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
+        "id": "call-15",
+        "title": "泰刚哥",
+        "body": "已接来电 · 0分42秒",
+        "time": "2026-12-10 2026-12-08 13:17",
+        "sender": "泰刚哥",
+        "kind": "call",
+        "meta": {
+          "phone": "",
+          "status": "answered"
+        }
       }
     ],
     "delivery": [
       {
-        "id": "test-item-delivery",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
+        "id": "delivery-01",
+        "title": "黄油年糕",
+        "body": "已送达 · 甜度正常 · 备注：不要辣。",
+        "time": "2026-12-10 19:12",
+        "sender": "外卖",
+        "kind": "order"
+      },
+      {
+        "id": "delivery-02",
+        "title": "十分糖奶茶",
+        "body": "已送达 · 全糖 · 去冰。",
+        "time": "2026-12-10 17:40",
+        "sender": "外卖",
+        "kind": "order"
+      },
+      {
+        "id": "delivery-03",
+        "title": "水果拼盘",
+        "body": "已送达 · 草莓、橘子、葡萄。",
+        "time": "2026-12-10 15:20",
+        "sender": "外卖",
+        "kind": "order"
+      },
+      {
+        "id": "delivery-04",
+        "title": "披萨",
+        "body": "已送达 · 原味芝士披萨。",
+        "time": "2026-12-10 20:02",
+        "sender": "外卖",
+        "kind": "order"
+      },
+      {
+        "id": "delivery-05",
+        "title": "茶泡饭",
+        "body": "已送达 · 不加辣。",
+        "time": "2026-12-10 12:50",
+        "sender": "外卖",
+        "kind": "order"
+      },
+      {
+        "id": "delivery-06",
+        "title": "零度可乐",
+        "body": "已送达 · 1罐。",
+        "time": "2026-12-10 20:15",
+        "sender": "外卖",
+        "kind": "order"
+      },
+      {
+        "id": "delivery-07",
+        "title": "炸酱面",
+        "body": "已送达 · 备注：酱多一点。",
+        "time": "2026-12-10 2026-12-09 19:30",
+        "sender": "外卖",
+        "kind": "order"
+      },
+      {
+        "id": "delivery-08",
+        "title": "水果",
+        "body": "已送达 · 苹果和橘子。",
+        "time": "2026-12-10 2026-12-09 14:12",
+        "sender": "外卖",
+        "kind": "order"
+      },
+      {
+        "id": "delivery-09",
+        "title": "鸡蛋三明治",
+        "body": "已送达。",
+        "time": "2026-12-10 2026-12-08 09:40",
+        "sender": "外卖",
+        "kind": "order"
+      },
+      {
+        "id": "delivery-10",
+        "title": "热汤",
+        "body": "已送达。",
+        "time": "2026-12-10 2026-12-08 18:30",
+        "sender": "外卖",
+        "kind": "order"
+      },
+      {
+        "id": "delivery-11",
+        "title": "咖啡",
+        "body": "已送达 · 无糖。",
+        "time": "2026-12-10 2026-12-07 11:20",
+        "sender": "外卖",
+        "kind": "order"
+      },
+      {
+        "id": "delivery-12",
+        "title": "披萨",
+        "body": "已送达 · 大份。",
+        "time": "2026-12-10 2026-12-06 20:11",
+        "sender": "外卖",
+        "kind": "order"
       }
     ],
-    "forum": [
+    "taobao": [
       {
-        "id": "test-item-forum",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
+        "id": "shop-01",
+        "title": "香薰蜡烛",
+        "body": "已收货 · 羽然哥推荐的香型。",
+        "time": "2026-12-10 2026-12-08 14:30",
+        "sender": "购物",
+        "kind": "order"
+      },
+      {
+        "id": "shop-02",
+        "title": "保温杯",
+        "body": "已收货 · 蓝色。",
+        "time": "2026-12-10 2026-12-06 10:10",
+        "sender": "购物",
+        "kind": "order"
+      },
+      {
+        "id": "shop-03",
+        "title": "护手霜",
+        "body": "已收货 · 桃子香。",
+        "time": "2026-12-10 2026-12-04 13:25",
+        "sender": "购物",
+        "kind": "order"
+      },
+      {
+        "id": "shop-04",
+        "title": "耳机收纳袋",
+        "body": "已收货。",
+        "time": "2026-12-10 2026-12-02 18:05",
+        "sender": "购物",
+        "kind": "order"
+      },
+      {
+        "id": "shop-05",
+        "title": "毛绒挂件",
+        "body": "已收货。",
+        "time": "2026-12-10 2026-11-29 16:40",
+        "sender": "购物",
+        "kind": "order"
+      },
+      {
+        "id": "shop-06",
+        "title": "袜子",
+        "body": "已收货 · 厚款。",
+        "time": "2026-12-10 2026-11-27 12:11",
+        "sender": "购物",
+        "kind": "order"
+      },
+      {
+        "id": "shop-07",
+        "title": "香薰补充装",
+        "body": "运输中。",
+        "time": "2026-12-10 2026-12-10 10:30",
+        "sender": "购物",
+        "kind": "order"
+      },
+      {
+        "id": "shop-08",
+        "title": "手机壳",
+        "body": "已收货。",
+        "time": "2026-12-10 2026-11-21 09:50",
+        "sender": "购物",
+        "kind": "order"
+      },
+      {
+        "id": "shop-09",
+        "title": "笔记本",
+        "body": "已收货。",
+        "time": "2026-12-10 2026-11-18 17:22",
+        "sender": "购物",
+        "kind": "order"
+      },
+      {
+        "id": "shop-10",
+        "title": "围巾",
+        "body": "已收货。",
+        "time": "2026-12-10 2026-11-15 15:03",
+        "sender": "购物",
+        "kind": "order"
       }
     ],
     "instagram": [
       {
-        "id": "test-item-instagram",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "tiktok": [
+        "id": "ig-post-01",
+        "title": "@wxxyexnwg6",
+        "body": "오늘도 같이 연습 완료 🍙\n今天也一起练习完成。",
+        "time": "2026-12-10 2026-12-10 18:30",
+        "sender": "羽然",
+        "kind": "post",
+        "likes": 18420,
+        "comments": [
+          "오늘도 수고했어!",
+          "大家辛苦啦！"
+        ],
+        "meta": {
+          "account": "@wxxyexnwg6",
+          "postType": "post"
+        }
+      },
       {
-        "id": "test-item-tiktok",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
+        "id": "ig-story-01",
+        "title": "Close Friends · 🍍",
+        "body": "快拍文字：生日快乐，今天吃了很多水果。",
+        "time": "2026-12-10 2026-12-10 20:12",
+        "sender": "Zero",
+        "kind": "post",
+        "meta": {
+          "account": "@wegosix_zero",
+          "story": "true",
+          "audience": "close-friends"
+        }
+      },
+      {
+        "id": "ig-post-02",
+        "title": "@wegosix_xiucha",
+        "body": "오늘 Xiu School 준비 중 💜\n今天正在准备Xiu School。",
+        "time": "2026-12-10 2026-12-10 15:40",
+        "sender": "时雨",
+        "kind": "post",
+        "likes": 21200,
+        "comments": [
+          "기대돼요!"
+        ],
+        "meta": {
+          "account": "@wegosix_xiucha",
+          "postType": "post"
+        }
+      },
+      {
+        "id": "ig-post-03",
+        "title": "@wegosix_taegang",
+        "body": "비 오는 날엔 따뜻하게 입기 🍊\n下雨天要穿暖一点。",
+        "time": "2026-12-10 2026-12-09 19:05",
+        "sender": "泰刚",
+        "kind": "post",
+        "likes": 12600,
+        "comments": [
+          "태강이도 따뜻하게!"
+        ],
+        "meta": {
+          "account": "@wegosix_taegang",
+          "postType": "post"
+        }
+      },
+      {
+        "id": "ig-post-04",
+        "title": "@wxxyexnwg6",
+        "body": "산책하다가 본 작은 친구\n散步时看到的小动物。",
+        "time": "2026-12-10 2026-12-08 16:10",
+        "sender": "羽然",
+        "kind": "post",
+        "likes": 16800,
+        "comments": [
+          "귀여워요"
+        ],
+        "meta": {
+          "account": "@wxxyexnwg6",
+          "postType": "post"
+        }
+      },
+      {
+        "id": "ig-story-02",
+        "title": "Story · 练习室",
+        "body": "快拍文字：오늘도 파이팅！今天也加油！",
+        "time": "2026-12-10 2026-12-10 17:02",
+        "sender": "空汰",
+        "kind": "post",
+        "meta": {
+          "account": "@kuta",
+          "story": "true"
+        }
       }
     ],
     "twitter": [
       {
-        "id": "test-item-twitter",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "youtube": [
+        "id": "x-post-01",
+        "title": "@wegosix_zero",
+        "body": "오늘은 고마운 마음을 많이 받은 날. 작은 순간들이 오래 남았으면 좋겠다. 🍀\n今天收到了很多感谢与心意的一天。希望这些小小瞬间能留下很久。",
+        "time": "2026-12-10 2026-12-10 21:02",
+        "sender": "Zero",
+        "kind": "post",
+        "likes": 9300,
+        "comments": [
+          "생일 축하해요!"
+        ],
+        "meta": {
+          "account": "@wegosix_zero"
+        }
+      },
       {
-        "id": "test-item-youtube",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "snapchat": [
+        "id": "x-post-02",
+        "title": "@wegosix_taegang",
+        "body": "내일 추워진대요. 다들 따뜻하게 입기! 🍊\n听说明天会降温，大家都要穿暖和！",
+        "time": "2026-12-10 2026-12-10 18:02",
+        "sender": "泰刚",
+        "kind": "post",
+        "likes": 6100,
+        "meta": {
+          "account": "@wegosix_taegang"
+        }
+      },
       {
-        "id": "test-item-snapchat",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "facebook": [
+        "id": "x-post-03",
+        "title": "@wegosix_xiucha",
+        "body": "3:33 좋은 일 생기길 💜\n3:33 希望有好事发生。",
+        "time": "2026-12-10 2026-12-10 15:33",
+        "sender": "时雨",
+        "kind": "post",
+        "likes": 8200,
+        "meta": {
+          "account": "@wegosix_xiucha"
+        }
+      },
       {
-        "id": "test-item-facebook",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "reddit": [
+        "id": "x-post-04",
+        "title": "@wegosix_wooyeon",
+        "body": "추운 날 오래 걷는 것도 좋네\n冷天里走很久也不错。",
+        "time": "2026-12-10 2026-12-09 22:01",
+        "sender": "羽然",
+        "kind": "post",
+        "likes": 7300,
+        "meta": {
+          "account": "@wegosix_wooyeon"
+        }
+      },
       {
-        "id": "test-item-reddit",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "spotify": [
-      {
-        "id": "test-item-spotify",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "netflix": [
-      {
-        "id": "test-item-netflix",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "pinterest": [
-      {
-        "id": "test-item-pinterest",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
+        "id": "x-post-05",
+        "title": "@wegosix_zero",
+        "body": "Cantabile. 오늘도 노래처럼.\nCantabile。今天也像唱歌一样。",
+        "time": "2026-12-10 2026-12-09 20:10",
+        "sender": "Zero",
+        "kind": "post",
+        "likes": 10200,
+        "meta": {
+          "account": "@wegosix_zero"
+        }
       }
     ],
     "threads": [
       {
-        "id": "test-item-threads",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "test-threads-message-1",
-        "title": "测试会话1",
-        "body": "这是一条测试消息。",
-        "sender": "测试联系人1",
-        "folder": "私信"
-      },
-      {
-        "id": "test-threads-activity-1",
-        "title": "测试动态1",
-        "body": "这是一条测试回复动态。",
-        "sender": "测试用户1",
+        "id": "th-01",
+        "title": "Zero",
+        "body": "오늘 생일인데 막내가 더 신났음 ㅋㅋ\n今天是我的生日，结果忙内比我还兴奋ㅋㅋ",
+        "time": "2026-12-10 2026-12-10 20:44",
+        "sender": "Zero",
+        "kind": "post",
+        "likes": 4300,
+        "comments": [
+          "ㅋㅋㅋㅋ 귀여워"
+        ],
         "meta": {
-          "activityType": "reply"
+          "account": "Zero"
         }
       },
       {
-        "id": "test-threads-message-2",
-        "title": "测试会话2",
-        "body": "这是一条测试消息。",
-        "sender": "测试联系人2",
-        "folder": "私信"
-      },
-      {
-        "id": "test-threads-activity-2",
-        "title": "测试动态2",
-        "body": "这是一条测试回复动态。",
-        "sender": "测试用户2",
+        "id": "th-02",
+        "title": "Taegang",
+        "body": "내일 날씨 추워진다니까 옷 따뜻하게 입기. 진짜임.\n明天降温，记得穿暖和。认真的。",
+        "time": "2026-12-10 2026-12-10 18:50",
+        "sender": "泰刚",
+        "kind": "post",
+        "likes": 2800,
         "meta": {
-          "activityType": "reply"
+          "account": "Taegang"
         }
       },
       {
-        "id": "test-threads-message-3",
-        "title": "测试会话3",
-        "body": "这是一条测试消息。",
-        "sender": "测试联系人3",
-        "folder": "私信"
+        "id": "th-03",
+        "title": "Xiu",
+        "body": "오늘도 연습실에서 살아남음\n今天也成功从练习室生还。",
+        "time": "2026-12-10 2026-12-10 17:21",
+        "sender": "时雨",
+        "kind": "post",
+        "likes": 3900,
+        "meta": {
+          "account": "Xiu"
+        }
       },
       {
-        "id": "test-threads-activity-3",
-        "title": "测试动态3",
-        "body": "这是一条测试回复动态。",
-        "sender": "测试用户3",
+        "id": "th-04",
+        "title": "Wooyeon",
+        "body": "세탁기 끝난 거 잊지 말기\n别忘了洗衣机已经洗完了。",
+        "time": "2026-12-10 2026-12-10 16:03",
+        "sender": "羽然",
+        "kind": "post",
+        "likes": 2500,
         "meta": {
-          "activityType": "reply"
+          "account": "Wooyeon"
+        }
+      },
+      {
+        "id": "th-05",
+        "title": "Kuta",
+        "body": "오늘은 진짜 행복한 날\n今天真的是幸福的一天。",
+        "time": "2026-12-10 2026-12-10 21:10",
+        "sender": "空汰",
+        "kind": "post",
+        "likes": 5100,
+        "meta": {
+          "account": "Kuta"
         }
       }
     ],
-    "appstore": [
+    "forum": [
       {
-        "id": "test-appstore",
-        "title": "测试内容",
-        "body": "这是一条测试内容。"
+        "id": "wv-01",
+        "title": "WEGO-6 공식 커뮤니티",
+        "body": "🎂 오늘은 Zero의 생일입니다!\n今天是Zero的生日！",
+        "time": "2026-12-10 2026-12-10 12:10",
+        "sender": "WEGO-6",
+        "kind": "post",
+        "likes": 32000,
+        "comments": [
+          "생일 축하해요!",
+          "生日快乐！"
+        ],
+        "meta": {
+          "community": "WEGO-6"
+        }
+      },
+      {
+        "id": "wv-02",
+        "title": "Zero의 Cantabile",
+        "body": "오늘의 추천 영화: About Time.\n今天推荐的电影：《About Time》。",
+        "time": "2026-12-10 2026-12-09 20:00",
+        "sender": "Zero",
+        "kind": "post",
+        "likes": 18400,
+        "comments": [
+          "저도 좋아해요!"
+        ],
+        "meta": {
+          "community": "WEGO-6"
+        }
+      },
+      {
+        "id": "wv-03",
+        "title": "Xiu School",
+        "body": "다음 라이브에서 기본 스텝 같이 해요.\n下次直播一起练基础舞步。",
+        "time": "2026-12-10 2026-12-08 19:30",
+        "sender": "时雨",
+        "kind": "post",
+        "likes": 15500,
+        "meta": {
+          "community": "WEGO-6"
+        }
+      },
+      {
+        "id": "wv-04",
+        "title": "오늘의 작은 행복",
+        "body": "오늘도 작은 행복 하나 찾기 🍀\n今天也寻找一个小小的幸福。",
+        "time": "2026-12-10 2026-12-07 21:00",
+        "sender": "Zero",
+        "kind": "post",
+        "likes": 16200,
+        "meta": {
+          "community": "WEGO-6"
+        }
+      }
+    ],
+    "mail": [
+      {
+        "id": "mail-01",
+        "title": "[WEGO-6] 12/11 Live Schedule",
+        "body": "直播时间：20:00。彩排：22:00。请提前确认耳返与设备。",
+        "time": "2026-12-10 2026-12-10 16:30",
+        "sender": "콘텐츠팀",
+        "kind": "text"
+      },
+      {
+        "id": "mail-02",
+        "title": "[WEGO-6] Cantabile Segment",
+        "body": "Zero的Cantabile特别环节：爵士乐推荐与短谈。",
+        "time": "2026-12-10 2026-12-09 13:00",
+        "sender": "콘텐츠팀",
+        "kind": "text"
+      },
+      {
+        "id": "mail-03",
+        "title": "[WEGO-6] Winter Outfit Notice",
+        "body": "明日气温下降，请准备保暖外套。",
+        "time": "2026-12-10 2026-12-10 18:10",
+        "sender": "매니저 형",
+        "kind": "text"
+      }
+    ],
+    "reminders": [
+      {
+        "id": "rem-01",
+        "title": "充电",
+        "body": "手机和耳机充电。",
+        "time": "2026-12-10 21:00",
+        "sender": "空汰",
+        "kind": "note"
+      },
+      {
+        "id": "rem-02",
+        "title": "外套",
+        "body": "明天出门前检查外套。",
+        "time": "2026-12-10 21:05",
+        "sender": "空汰",
+        "kind": "note"
+      },
+      {
+        "id": "rem-03",
+        "title": "直播",
+        "body": "明天直播前确认韩语自我介绍。",
+        "time": "2026-12-10 21:06",
+        "sender": "空汰",
+        "kind": "note"
+      },
+      {
+        "id": "rem-04",
+        "title": "生日",
+        "body": "给Zero哥再发一次生日祝福。",
+        "time": "2026-12-10 21:10",
+        "sender": "空汰",
+        "kind": "note"
+      },
+      {
+        "id": "rem-05",
+        "title": "香薰",
+        "body": "睡前点香薰蜡烛。",
+        "time": "2026-12-10 21:12",
+        "sender": "空汰",
+        "kind": "note"
+      }
+    ],
+    "weather": [
+      {
+        "id": "weather-01",
+        "title": "首尔",
+        "body": "多云转冷｜夜间气温下降。明天请注意保暖。",
+        "time": "2026-12-10 21:18",
+        "sender": "天气",
+        "kind": "text"
+      }
+    ],
+    "music": [
+      {
+        "id": "music-01",
+        "title": "Zero的Cantabile｜Jazz",
+        "body": "一段爵士乐推荐清单。",
+        "time": "2026-12-10 2026-12-10 20:00",
+        "sender": "Zero",
+        "kind": "note"
+      },
+      {
+        "id": "music-02",
+        "title": "在我心中",
+        "body": "直播练习曲目。",
+        "time": "2026-12-10 2026-12-09 22:00",
+        "sender": "空汰",
+        "kind": "note"
+      },
+      {
+        "id": "music-03",
+        "title": "I left my heart in San Francisco",
+        "body": "睡前播放清单。",
+        "time": "2026-12-10 2026-12-08 23:00",
+        "sender": "泰刚",
+        "kind": "note"
+      }
+    ],
+    "netease": [
+      {
+        "id": "nc-01",
+        "title": "Zero的Jazz Mix",
+        "body": "爵士乐收藏。",
+        "time": "2026-12-10 2026-12-10 20:30",
+        "sender": "Zero",
+        "kind": "note"
+      },
+      {
+        "id": "nc-02",
+        "title": "练习室循环",
+        "body": "WEGO-6练习曲目。",
+        "time": "2026-12-10 2026-12-09 19:30",
+        "sender": "空汰",
+        "kind": "note"
+      }
+    ],
+    "spotify": [
+      {
+        "id": "sp-01",
+        "title": "Cantabile",
+        "body": "Zero创建的爵士与电影配乐歌单。",
+        "time": "2026-12-10 2026-12-10 20:00",
+        "sender": "Zero",
+        "kind": "note"
+      },
+      {
+        "id": "sp-02",
+        "title": "宿舍夜间BGM",
+        "body": "睡前白噪音与轻音乐。",
+        "time": "2026-12-10 2026-12-09 23:00",
+        "sender": "泰刚",
+        "kind": "note"
       }
     ]
   },
-  "variables": {},
+  "variables": {
+    "phase": "curiosity",
+    "owner": "Kuta",
+    "birthdayMember": "Zero"
+  },
   "events": [],
   "tests": []
 }
