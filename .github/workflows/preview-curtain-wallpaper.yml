@@ -1,0 +1,60 @@
+name: Preview curtain wallpaper branch
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout production main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: main-src
+      - name: Checkout preview branch
+        uses: actions/checkout@v4
+        with:
+          ref: feature/passcode-1122-curtain-wallpaper
+          path: preview-src
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build production site
+        working-directory: main-src
+        run: |
+          npm ci
+          npm run typecheck
+          npm run lint
+          npm test
+          npm run story:validate
+          npm run story:test
+          npm run build
+      - name: Build preview site
+        working-directory: preview-src
+        run: |
+          npm ci
+          npm run typecheck
+          npm run lint
+          npm test
+          npm run story:validate
+          npm run story:test
+          npm run build
+      - name: Combine production and preview sites
+        run: |
+          mkdir -p site/previews/curtain-wallpaper
+          cp -R main-src/dist/. site/
+          cp -R preview-src/dist/. site/previews/curtain-wallpaper/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - name: Deploy combined Pages site
+        id: deployment
+        uses: actions/deploy-pages@v4
