@@ -26,7 +26,7 @@ export default defineConfig(({ command }) => ({
         ],
       },
       workbox: {
-        globPatterns: ["**/*.{js,css,html,svg}"],
+        globPatterns: ["**/*.{js,css,html,svg,webp}"],
         maximumFileSizeToCacheInBytes: 4000000,
       },
     }),
